@@ -1,0 +1,30 @@
+{
+  "name": "words-worth-knowing",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "extract": "node scripts/extract-terms.mjs",
+    "verify:terms": "node scripts/verify-terms.mjs",
+    "verify:app": "node scripts/verify-app.mjs",
+    "test": "npm run verify:terms && npm run build && npm run verify:app"
+  },
+  "dependencies": {
+    "@fontsource/poppins": "^5.2.7",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.2",
+    "esbuild": "^0.27.2",
+    "playwright": "^1.57.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.0"
+  }
+}
