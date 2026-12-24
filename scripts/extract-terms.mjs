@@ -12,10 +12,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const sourcePath = resolve(
-  process.argv[2] ??
-    "/home/ubuntu/.cursor/projects/workspace/uploads/words_worth_knowing_source_cc3d.tsx",
-);
+const sourcePath = resolve(process.argv[2] ?? resolve(root, "data/source.canvas.tsx"));
 const outPath = resolve(root, "data/terms.json");
 
 const PDF_TAX_IDS = new Set([

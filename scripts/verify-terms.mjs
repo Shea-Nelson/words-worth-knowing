@@ -7,7 +7,11 @@ import { spawnSync } from "node:child_process";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const data = JSON.parse(await readFile(resolve(root, "data/terms.json"), "utf8"));
+<<<<<<< HEAD
 const sourcePath = process.argv[2] ?? null;
+=======
+const sourcePath = process.argv[2] ?? resolve(root, "data/source.canvas.tsx");
+>>>>>>> f9192bf (Fix Pages deploy by vendoring the glossary source)
 
 const errors = [];
 const terms = data.terms ?? [];
