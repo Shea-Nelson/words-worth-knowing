@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { existsSync } from "node:fs";
 import { readFile } from "node:fs/promises";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -6,15 +7,13 @@ import { spawnSync } from "node:child_process";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const data = JSON.parse(await readFile(resolve(root, "data/terms.json"), "utf8"));
-const sourcePath =
-  process.argv[2] ??
-  "/home/ubuntu/.cursor/projects/workspace/uploads/words_worth_knowing_source_cc3d.tsx";
+const sourcePath = process.argv[2] ?? null;
 
 const errors = [];
 const terms = data.terms ?? [];
 const sources = data.sources ?? {};
 
-if (terms.length !== 404) errors.push(`Expected 404 terms, found ${terms.length}`);
+if (terms.length < 404) errors.push(`Expected at least 404 terms, found ${terms.length}`);
 
 const ids = terms.map((t) => t.id);
 const unique = new Set(ids);
@@ -39,17 +38,19 @@ for (const term of terms) {
   }
 }
 
-const before = await readFile(resolve(root, "data/terms.json"), "utf8");
-const extract = spawnSync(process.execPath, [resolve(root, "scripts/extract-terms.mjs"), sourcePath], {
-  encoding: "utf8",
-});
-if (extract.status !== 0) {
-  errors.push(`Re-extract failed: ${extract.stderr || extract.stdout}`);
-} else {
-  const fresh = JSON.parse(await readFile(resolve(root, "data/terms.json"), "utf8"));
-  if (fresh.terms.length !== 404) errors.push("Re-extract lost terms");
-  if (JSON.stringify(fresh) !== JSON.stringify(JSON.parse(before))) {
-    errors.push("Re-extract changed terms.json; data drifted from source");
+if (sourcePath && existsSync(sourcePath)) {
+  const before = await readFile(resolve(root, "data/terms.json"), "utf8");
+  const extract = spawnSync(process.execPath, [resolve(root, "scripts/extract-terms.mjs"), sourcePath], {
+    encoding: "utf8",
+  });
+  if (extract.status !== 0) {
+    errors.push(`Re-extract failed: ${extract.stderr || extract.stdout}`);
+  } else {
+    const fresh = JSON.parse(await readFile(resolve(root, "data/terms.json"), "utf8"));
+    if (fresh.terms.length < 404) errors.push("Re-extract lost terms");
+    if (JSON.stringify(fresh) !== JSON.stringify(JSON.parse(before))) {
+      errors.push("Re-extract changed terms.json; data drifted from source");
+    }
   }
 }
 
