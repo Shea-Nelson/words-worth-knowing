@@ -31,7 +31,7 @@ try {
   await page.goto("http://127.0.0.1:4173/words-worth-knowing/", { waitUntil: "networkidle" });
 
   const rendered = await page.locator("[data-term-id]").count();
-  if (rendered !== 404) fail(`Expected 404 rendered terms, found ${rendered}`);
+  if (rendered !== 408) fail(`Expected 408 rendered terms, found ${rendered}`);
 
   const target = page.locator('[data-term-id="goodhart"]');
   await target.locator('input[type="checkbox"]').click();
@@ -41,7 +41,7 @@ try {
   }
 
   const remaining = await page.locator("[data-term-id]").count();
-  if (remaining !== 403) fail(`Expected 403 learning terms after check-off, found ${remaining}`);
+  if (remaining !== 407) fail(`Expected 407 learning terms after check-off, found ${remaining}`);
 
   await page.getByRole("tab", { name: /Known 1/ }).click();
   const knownCount = await page.locator("[data-term-id]").count();
@@ -55,12 +55,12 @@ try {
   if ((await page.locator("[data-term-id]").count()) !== 1) fail("Known state did not persist after reload");
 
   await page.locator('[data-term-id="goodhart"] input[type="checkbox"]').click();
-  await page.getByRole("tab", { name: /Learning 404/ }).click();
-  if ((await page.locator("[data-term-id]").count()) !== 404) fail("Unchecking did not restore the term");
+  await page.getByRole("tab", { name: /Learning 408/ }).click();
+  if ((await page.locator("[data-term-id]").count()) !== 408) fail("Unchecking did not restore the term");
   if (!(await page.locator('[data-term-id="goodhart"]').count())) fail("Restored term missing from learning list");
 
   await browser.close();
-  console.log("App verification passed: 404 terms render, known tracking persists, uncheck restores.");
+  console.log("App verification passed: 408 terms render, known tracking persists, uncheck restores.");
 } catch (error) {
   console.error(error);
   process.exitCode = 1;

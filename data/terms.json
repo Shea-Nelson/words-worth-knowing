@@ -539,9 +539,69 @@
     "yt-KWXCkg6qYGA": {
       "label": "Syntax: Can AI Make Good Design?, May 20, 2026 (manual English subtitles)",
       "href": "https://www.youtube.com/watch?v=KWXCkg6qYGA"
+    },
+    "yt-DgNnWKhlo6s": {
+      "label": "Kai: Is Qwen4 35B Still The Best Local AI?, Dec 24, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=DgNnWKhlo6s"
     }
   },
   "terms": [
+    {
+      "id": "specdecoding",
+      "term": "Speculative decoding (drafter, draft model)",
+      "meaning": "A small helper model, the drafter, guesses the next few tokens, and the big model checks all of those guesses in one pass. Correct guesses are kept, so output comes faster without changing what the model would have said. MTP (multi-token prediction) and DFlash are drafter types.",
+      "example": "On an RTX 4090 in llama.cpp, Muse Glimmer 1.5 went from about 50 tokens a second without its drafter to about 112 with it, while Qwen 4 went from 135 to 186. With both drafters off, Qwen was 2.7 times as fast as Glimmer; with them on, only 1.7 times.",
+      "ask": "Turn on speculative decoding with this model's drafter and compare tokens per second with and without it.",
+      "group": "ai",
+      "category": "ai",
+      "added": "Dec 24, 2026",
+      "source": "yt-DgNnWKhlo6s",
+      "sourceLabel": "Kai: Is Qwen4 35B Still The Best Local AI?, Dec 24, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=DgNnWKhlo6s",
+      "originalIndex": -4
+    },
+    {
+      "id": "reasoningeffort",
+      "term": "Reasoning effort (thinking level)",
+      "meaning": "A setting (for example low, high, xhigh) that controls how much a model thinks before answering. Models can ship with different defaults, so a test run on defaults can be unfair, and a high level on an easy question wastes a lot of time.",
+      "example": "Muse Glimmer 1.5 defaults to xhigh while Qwen 4 35B A3B defaults to high. On eight French prompts, Glimmer took 392 seconds at high but 139 at low; on hard terminal tasks, default Qwen passed about half as many as Qwen at xhigh.",
+      "ask": "Use low reasoning effort for quick questions and small edits, and xhigh for hard agent jobs; tell me which level you used.",
+      "group": "ai",
+      "category": "ai",
+      "added": "Dec 24, 2026",
+      "source": "yt-DgNnWKhlo6s",
+      "sourceLabel": "Kai: Is Qwen4 35B Still The Best Local AI?, Dec 24, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=DgNnWKhlo6s",
+      "originalIndex": -3
+    },
+    {
+      "id": "densemoevs",
+      "term": "Dense model vs. mixture-of-experts (MoE)",
+      "meaning": "A dense model uses nearly all of its weights for every token. A mixture-of-experts model splits its weights into groups (experts) and uses only a few per token, so a bigger MoE can be much faster per token. A dense model usually has to sit entirely in GPU memory, while parts of an MoE (such as a lookup table) can stay in system RAM or on an SSD.",
+      "example": "Muse Glimmer 1.5 is dense with 30 billion weights; Qwen 4 35B A3B is an MoE that uses about 3 billion weights per token, so Glimmer does around 10 times the work per token. Qwen's extra ~20-billion-weight lookup table can stay on the SSD.",
+      "ask": "Is this model dense or MoE, how many parameters are active per token, and which parts can stay off the GPU?",
+      "group": "ai",
+      "category": "ai",
+      "added": "Dec 24, 2026",
+      "source": "yt-DgNnWKhlo6s",
+      "sourceLabel": "Kai: Is Qwen4 35B Still The Best Local AI?, Dec 24, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=DgNnWKhlo6s",
+      "originalIndex": -2
+    },
+    {
+      "id": "finishvsspeed",
+      "term": "Time to finish vs. tokens per second",
+      "meaning": "How long a job takes depends on how fast a model writes tokens and on how many tokens it decides to write, including thinking. A slower model that writes far less can finish first, and the same two models can swap winners between short jobs and long multi-step jobs.",
+      "example": "Kai's one-minute check divides the faster model's tokens per second by the slower one's: in the Qwen vs. Glimmer tests, about 2 or lower meant Glimmer finished long jobs first, and 4 or higher meant Qwen did. On long agent tasks Glimmer took 17 minutes vs. 47, but on single questions Qwen was done in less than half the time.",
+      "ask": "Compare these models by time to finish the whole job, not just tokens per second, and count retries.",
+      "group": "ai",
+      "category": "ai",
+      "added": "Dec 24, 2026",
+      "source": "yt-DgNnWKhlo6s",
+      "sourceLabel": "Kai: Is Qwen4 35B Still The Best Local AI?, Dec 24, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=DgNnWKhlo6s",
+      "originalIndex": -1
+    },
     {
       "id": "goodhart",
       "term": "Goodhart's Law",
