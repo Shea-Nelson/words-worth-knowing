@@ -543,6 +543,10 @@
     "yt-DgNnWKhlo6s": {
       "label": "Kai: Is Qwen4 35B Still The Best Local AI?, Dec 24, 2026 (auto-captions)",
       "href": "https://www.youtube.com/watch?v=DgNnWKhlo6s"
+    },
+    "yt-7k6zDKM5nJI": {
+      "label": "Brighter with Herbert: Uber's Entire Robotaxi Lead Over Tesla Is 2 Cents, Dec 25, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=7k6zDKM5nJI"
     }
   },
   "terms": [
@@ -6285,6 +6289,104 @@
       "example": "Cells closing their gap junctions was compared to a slime mold fragment deciding whether to rejoin the group.",
       "ask": "Reframe the cancer question as why cooperation holds, and what breaks it.",
       "originalIndex": 403
+    },
+    {
+      "id": "deadheadmiles",
+      "term": "Deadhead miles (empty miles)",
+      "meaning": "Miles a vehicle drives with no paying passenger. Those miles still cost energy, wear, and insurance, so a cost quoted per mile driven is lower than the same cost spread only over paid miles.",
+      "example": "A model discussed on the show assumed Tesla robotaxis drive 45% of miles empty and autonomous cars on Uber 35%. At 15 cents of insurance per mile driven, the 45% empty share pushed Tesla's insurance to about 27 cents per paid mile.",
+      "ask": "Separate cost per mile driven from cost per paid mile, and say how many empty miles are assumed.",
+      "group": "systems",
+      "category": "science-econ",
+      "added": "Dec 26, 2026",
+      "source": "yt-7k6zDKM5nJI",
+      "sourceLabel": "Brighter with Herbert: Uber's Entire Robotaxi Lead Over Tesla Is 2 Cents, Dec 25, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=7k6zDKM5nJI",
+      "originalIndex": -5
+    },
+    {
+      "id": "utilization",
+      "term": "Utilization (paid trips per vehicle per day)",
+      "meaning": "How much of the time, or how many paid jobs, an asset actually completes. Fixed costs such as the vehicle, depot, and insurance are spread over those paid jobs, so a busier asset has a lower cost per job.",
+      "example": "The chart gave autonomous cars on Uber 26 paid rides a day and Tesla 17. One extra Tesla ride, from 17 to 18, moved modeled cost from about $2.06 to about $2.02 a mile and erased a 2-cent gap.",
+      "ask": "State the utilization assumption, and show how the cost per ride changes if utilization rises by one trip.",
+      "group": "systems",
+      "category": "science-econ",
+      "added": "Dec 26, 2026",
+      "source": "yt-7k6zDKM5nJI",
+      "sourceLabel": "Brighter with Herbert: Uber's Entire Robotaxi Lead Over Tesla Is 2 Cents, Dec 25, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=7k6zDKM5nJI",
+      "originalIndex": -6
+    },
+    {
+      "id": "takerate",
+      "term": "Take rate",
+      "meaning": "The share of a transaction that a marketplace keeps. A higher take rate raises the platform's revenue, but it also raises the price the customer pays or cuts what the provider earns.",
+      "example": "Uber's CFO suggested a 30% utilization gain could justify a take rate as high as 23%. Cutting that modeled take rate from 23% to 15% lowered cost from $2.04 to $1.81 a mile, but cut platform revenue per dollar of gross bookings by 35%.",
+      "ask": "Name the take rate, and show what happens to price and to platform revenue if it changes.",
+      "group": "systems",
+      "category": "science-econ",
+      "added": "Dec 26, 2026",
+      "source": "yt-7k6zDKM5nJI",
+      "sourceLabel": "Brighter with Herbert: Uber's Entire Robotaxi Lead Over Tesla Is 2 Cents, Dec 25, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=7k6zDKM5nJI",
+      "originalIndex": -7
+    },
+    {
+      "id": "cannibalization",
+      "term": "Cannibalization",
+      "meaning": "When a new product or channel takes sales, trips, or margin away from an existing one owned by the same company. The new thing can look like an advantage while it is small and become a threat to the old business as it scales.",
+      "example": "In a market of 1 million rides a day, 1,000 autonomous cars at 26 trips cover about 2.6% of rides, but 30,000 cover about 78%, leaving little work for Uber's human drivers.",
+      "ask": "Check whether growth in the new offering replaces the existing business instead of adding to it.",
+      "group": "systems",
+      "category": "science-econ",
+      "added": "Dec 26, 2026",
+      "source": "yt-7k6zDKM5nJI",
+      "sourceLabel": "Brighter with Herbert: Uber's Entire Robotaxi Lead Over Tesla Is 2 Cents, Dec 25, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=7k6zDKM5nJI",
+      "originalIndex": -8
+    },
+    {
+      "id": "capitalefficiency",
+      "term": "Capital efficiency",
+      "meaning": "How much useful output a given amount of invested money produces. A cheaper asset can win even if each unit is less productive, because the same budget buys more units.",
+      "example": "With a $20,000 gap between a $30,000 Cybercab and a $50,000 partner car, the same capital buys about 67% more Teslas. At $30 billion, 1 million Cybercabs at 17 trips made 17 million trips, versus 15.6 million for the fewer Uber-partner cars at 26 trips.",
+      "ask": "Compare total output for the same capital, not only output per vehicle.",
+      "group": "systems",
+      "category": "science-econ",
+      "added": "Dec 26, 2026",
+      "source": "yt-7k6zDKM5nJI",
+      "sourceLabel": "Brighter with Herbert: Uber's Entire Robotaxi Lead Over Tesla Is 2 Cents, Dec 25, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=7k6zDKM5nJI",
+      "originalIndex": -9
+    },
+    {
+      "id": "economiesofscale",
+      "term": "Economies of scale",
+      "meaning": "The tendency for average cost per unit to fall as volume grows, because depots, software, support, and staff are shared across more units instead of rising in a straight line.",
+      "example": "The opposing model kept Tesla depot cost near $18,000 per vehicle per year. Cern Basher argued that figure should fall as the fleet grows, and that app and dispatch costs would not scale linearly to millions of cars.",
+      "ask": "Say which costs are fixed and whether the per-unit cost should fall as volume grows.",
+      "group": "systems",
+      "category": "science-econ",
+      "added": "Dec 26, 2026",
+      "source": "yt-7k6zDKM5nJI",
+      "sourceLabel": "Brighter with Herbert: Uber's Entire Robotaxi Lead Over Tesla Is 2 Cents, Dec 25, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=7k6zDKM5nJI",
+      "originalIndex": -10
+    },
+    {
+      "id": "flywheel",
+      "term": "Flywheel",
+      "meaning": "A loop where one advantage makes the next one easier, so the lead compounds. Lower cost buys more capacity, more capacity brings more volume, and more volume lowers cost again.",
+      "example": "A cheaper Cybercab lets Tesla put more cars in service for the same money, which can produce more trips, which spreads fixed costs further and funds still more cars.",
+      "ask": "Trace the loop: which advantage feeds the next one, and where could it stall?",
+      "group": "systems",
+      "category": "science-econ",
+      "added": "Dec 26, 2026",
+      "source": "yt-7k6zDKM5nJI",
+      "sourceLabel": "Brighter with Herbert: Uber's Entire Robotaxi Lead Over Tesla Is 2 Cents, Dec 25, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=7k6zDKM5nJI",
+      "originalIndex": -11
     }
   ]
 }
