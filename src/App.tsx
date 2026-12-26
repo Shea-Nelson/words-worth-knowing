@@ -1,5 +1,12 @@
-import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import glossary from "../data/terms.json";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { BackupDialog, ResetDialog } from "./components/BackupDialogs";
+import { Flashcards } from "./components/Flashcards";
+import { SiteHeader } from "./components/SiteHeader";
+import { SurpriseCard } from "./components/SurpriseCard";
+import { TermCard } from "./components/TermCard";
+import { Toast, type ToastState } from "./components/Toast";
+import { Toolbar } from "./components/Toolbar";
+import { CATEGORIES, TERMS, VALID_IDS, copyText, matchesQuery, sortTerms } from "./glossary";
 import {
   emptyProgress,
   exportProgress,
@@ -8,21 +15,7 @@ import {
   saveProgress,
 } from "./progress";
 import { applyThemePref, cycleThemePref, readThemePref, resolvedTheme, type ThemePref } from "./theme";
-import type { CategoryId, Density, GlossaryData, Progress, SortId, Term, ViewId } from "./types";
-
-const data = glossary as GlossaryData;
-const TERMS = data.terms;
-const CATEGORIES = data.categories;
-const VALID_IDS = new Set(TERMS.map((term) => term.id));
-const CATEGORY_BY_ID = Object.fromEntries(CATEGORIES.map((category) => [category.id, category])) as Record<
-  CategoryId,
-  (typeof CATEGORIES)[number]
->;
-
-type ToastState = {
-  message: string;
-  undo?: () => void;
-} | null;
+import type { CategoryId, Density, Progress, SortId, Term, ViewId } from "./types";
 
 type FlashState = {
   ids: string[];
@@ -30,56 +23,6 @@ type FlashState = {
   revealed: boolean;
   title: string;
 } | null;
-
-function parseAdded(value: string) {
-  const stamp = Date.parse(value);
-  return Number.isNaN(stamp) ? 0 : stamp;
-}
-
-function matchesQuery(term: Term, query: string) {
-  if (!query) return true;
-  const haystack = [
-    term.term,
-    term.meaning,
-    term.example,
-    term.ask,
-    CATEGORY_BY_ID[term.category].label,
-    term.sourceLabel,
-    term.alsoInLabel ?? "",
-  ]
-    .join(" ")
-    .toLowerCase();
-  return haystack.includes(query);
-}
-
-function sortTerms(terms: Term[], sort: SortId, known: Record<string, string>) {
-  const copy = [...terms];
-  if (sort === "az") {
-    copy.sort((a, b) => a.term.localeCompare(b.term, undefined, { sensitivity: "base" }));
-  } else if (sort === "newest") {
-    copy.sort((a, b) => parseAdded(b.added) - parseAdded(a.added) || a.originalIndex - b.originalIndex);
-  } else if (sort === "mastered") {
-    copy.sort((a, b) => (known[b.id] ?? "").localeCompare(known[a.id] ?? "") || a.term.localeCompare(b.term));
-  } else {
-    copy.sort((a, b) => a.originalIndex - b.originalIndex);
-  }
-  return copy;
-}
-
-async function copyText(text: string) {
-  try {
-    await navigator.clipboard.writeText(text);
-    return true;
-  } catch {
-    const area = document.createElement("textarea");
-    area.value = text;
-    document.body.append(area);
-    area.select();
-    const ok = document.execCommand("copy");
-    area.remove();
-    return ok;
-  }
-}
 
 export default function App() {
   const [progress, setProgress] = useState<Progress>(() => loadProgress(VALID_IDS));
@@ -302,156 +245,51 @@ export default function App() {
 
   return (
     <>
-      <header className="site">
-        <div className="wrap header-row">
-          <div className="brand-block">
-            <p className="kicker">Personal glossary</p>
-            <h1>Words worth knowing</h1>
-            <p className="quote">
-              “{data.quote.text}” <cite>{data.quote.cite}</cite>
-            </p>
-          </div>
-          <div className="header-tools">
-            <button
-              type="button"
-              className="icon-btn"
-              onClick={() => setThemePref(cycleThemePref(themePref))}
-              aria-label={renderedTheme === "dark" ? "Switch to light theme" : "Switch to dark theme"}
-            >
-              {renderedTheme === "dark" ? "Light" : "Dark"}
-            </button>
-            <button type="button" className="ghost-btn" onClick={() => setBackupOpen(true)}>
-              Backup
-            </button>
-          </div>
-        </div>
-        <div className="wrap mastery" aria-live="polite">
-          <div className="mastery-copy">
-            <strong>
-              {knownCount} / {TERMS.length} known · {percentLabel}
-            </strong>
-          </div>
-          <div className="meter" role="progressbar" aria-valuemin={0} aria-valuemax={TERMS.length} aria-valuenow={knownCount}>
-            <span style={{ width: `${percentValue}%` }} />
-          </div>
-          <ul className="cat-meters">
-            {CATEGORIES.map((category) => {
-              const total = TERMS.filter((term) => term.category === category.id).length;
-              const known = knownByCategory[category.id];
-              const width = total ? Math.round((known / total) * 100) : 0;
-              return (
-                <li key={category.id} data-category={category.id}>
-                  <span>{category.label}</span>
-                  <span className="mini-meter">
-                    <span style={{ width: `${width}%` }} />
-                  </span>
-                  <span>
-                    {known}/{total}
-                  </span>
-                </li>
-              );
-            })}
-          </ul>
-        </div>
-      </header>
+      <SiteHeader
+        knownCount={knownCount}
+        percentLabel={percentLabel}
+        percentValue={percentValue}
+        knownByCategory={knownByCategory}
+        renderedTheme={renderedTheme}
+        onCycleTheme={() => setThemePref(cycleThemePref(themePref))}
+        onOpenBackup={() => setBackupOpen(true)}
+      />
 
-      <div className="toolbar">
-        <div className="wrap">
-          <label className="search-label" htmlFor="search">
-            Search
-          </label>
-          <div className="search-row">
-            <input
-              id="search"
-              ref={searchRef}
-              className="search-field"
-              value={query}
-              onChange={(event) => setQuery(event.target.value)}
-              placeholder="Search terms, meanings, or sources"
-              autoComplete="off"
-            />
-            <button type="button" className="ghost-btn" onClick={surprise}>
-              Surprise me
-            </button>
-            <button type="button" className="solid-btn" onClick={() => openFlash(view === "known" ? "known" : "visible")}>
-              Flashcards
-            </button>
-          </div>
-          <div className="pills" role="tablist" aria-label="Categories">
-            <Pill active={view === "learning"} onClick={() => setView("learning")} label={`Learning ${TERMS.length - knownCount}`} />
-            {CATEGORIES.map((category) => (
-              <Pill
-                key={category.id}
-                active={view === category.id}
-                onClick={() => setView(category.id)}
-                label={`${category.label} ${remainingByCategory[category.id]}`}
-                category={category.id}
-              />
-            ))}
-            <Pill active={view === "starred"} onClick={() => setView("starred")} label={`Starred ${progress.starred.length}`} />
-            <Pill active={view === "known"} onClick={() => setView("known")} label={`Known ${knownCount}`} />
-          </div>
-          <div className="controls">
-            {view === "known" ? (
-              <label>
-                Original category
-                <select value={knownCategory} onChange={(event) => setKnownCategory(event.target.value as CategoryId | "all")}>
-                  <option value="all">All categories</option>
-                  {CATEGORIES.map((category) => (
-                    <option key={category.id} value={category.id}>
-                      {category.label} ({knownByCategory[category.id]})
-                    </option>
-                  ))}
-                </select>
-              </label>
-            ) : null}
-            <label>
-              Sort
-              <select value={sort} onChange={(event) => setSort(event.target.value as SortId)}>
-                <option value="original">Original order</option>
-                <option value="newest">Newest first</option>
-                <option value="az">A–Z</option>
-                {view === "known" ? <option value="mastered">Recently mastered</option> : null}
-              </select>
-            </label>
-            <div className="density" role="group" aria-label="Density">
-              <button type="button" className={density === "cards" ? "is-on" : ""} onClick={() => setDensity("cards")}>
-                Card grid
-              </button>
-              <button type="button" className={density === "compact" ? "is-on" : ""} onClick={() => setDensity("compact")}>
-                Compact list
-              </button>
-            </div>
-            <p className="count">
-              {visible.length} shown
-              {view === "known" ? " in Known / Review later" : ""}
-            </p>
-          </div>
-        </div>
-      </div>
+      <Toolbar
+        searchRef={searchRef}
+        query={query}
+        onQuery={setQuery}
+        onSurprise={surprise}
+        onFlashcards={() => openFlash(view === "known" ? "known" : "visible")}
+        view={view}
+        onView={setView}
+        knownCount={knownCount}
+        remainingByCategory={remainingByCategory}
+        starredCount={progress.starred.length}
+        knownCategory={knownCategory}
+        onKnownCategory={setKnownCategory}
+        knownByCategory={knownByCategory}
+        sort={sort}
+        onSort={setSort}
+        density={density}
+        onDensity={setDensity}
+        visibleCount={visible.length}
+      />
 
       <main id="main" className="wrap">
         {surpriseTerm ? (
-          <article className="surprise" data-category={surpriseTerm.category}>
-            <p className="kicker">10-second study</p>
-            <h2>{surpriseTerm.term}</h2>
-            <p>{surpriseTerm.meaning}</p>
-            <div className="card-actions">
-              <button type="button" className="solid-btn" onClick={() => setKnown(surpriseTerm.id, true)}>
-                Mark as known
-              </button>
-              <button type="button" className="ghost-btn" onClick={() => setSurpriseId(null)}>
-                Close
-              </button>
-            </div>
-          </article>
+          <SurpriseCard
+            term={surpriseTerm}
+            onKnown={() => setKnown(surpriseTerm.id, true)}
+            onClose={() => setSurpriseId(null)}
+          />
         ) : null}
 
         {visible.length === 0 ? (
           <p className="empty">No terms match the current search and filters.</p>
         ) : (
           <div className={density === "cards" ? "grid" : "list"} data-testid="term-list">
-            {visible.map((term) => (
+            {visible.map((term: Term) => (
               <TermCard
                 key={term.id}
                 term={term}
@@ -511,304 +349,28 @@ export default function App() {
       ) : null}
 
       {backupOpen ? (
-        <ModalDialog labelledBy="backup-title" onClose={() => setBackupOpen(false)}>
-          <h2 id="backup-title">Backup progress</h2>
-          <p>Export or import known words, mastered times, and starred IDs as JSON.</p>
-          <div className="card-actions">
-            <button type="button" className="solid-btn" onClick={downloadBackup}>
-              Export JSON
-            </button>
-            <button type="button" className="ghost-btn" onClick={() => importRef.current?.click()}>
-              Import JSON
-            </button>
-            <button type="button" className="danger-btn" onClick={() => setResetOpen(true)}>
-              Reset progress
-            </button>
-            <button type="button" className="ghost-btn" onClick={() => setBackupOpen(false)}>
-              Close
-            </button>
-          </div>
-          <input
-            ref={importRef}
-            type="file"
-            accept="application/json"
-            hidden
-            onChange={(event) => {
-              const file = event.target.files?.[0];
-              if (file) void importBackup(file);
-              event.target.value = "";
-            }}
-          />
-        </ModalDialog>
+        <BackupDialog
+          importRef={importRef}
+          onExport={downloadBackup}
+          onImportFile={(file) => void importBackup(file)}
+          onReset={() => setResetOpen(true)}
+          onClose={() => setBackupOpen(false)}
+        />
       ) : null}
 
       {resetOpen ? (
-        <ModalDialog labelledBy="reset-title" onClose={() => setResetOpen(false)}>
-          <h2 id="reset-title">Reset progress?</h2>
-          <p>This clears known words, mastered times, and stars on this device.</p>
-          <div className="card-actions">
-            <button
-              type="button"
-              className="danger-btn"
-              onClick={() => {
-                setProgress(emptyProgress());
-                setResetOpen(false);
-                setBackupOpen(false);
-                showToast("Progress reset.");
-              }}
-            >
-              Reset everything
-            </button>
-            <button type="button" className="ghost-btn" onClick={() => setResetOpen(false)}>
-              Cancel
-            </button>
-          </div>
-        </ModalDialog>
+        <ResetDialog
+          onConfirm={() => {
+            setProgress(emptyProgress());
+            setResetOpen(false);
+            setBackupOpen(false);
+            showToast("Progress reset.");
+          }}
+          onCancel={() => setResetOpen(false)}
+        />
       ) : null}
 
-      {toast ? (
-        <div className="toast" role="status">
-          <span>{toast.message}</span>
-          {toast.undo ? (
-            <button type="button" onClick={toast.undo}>
-              Undo
-            </button>
-          ) : null}
-        </div>
-      ) : null}
+      {toast ? <Toast toast={toast} /> : null}
     </>
-  );
-}
-
-function ModalDialog({
-  labelledBy,
-  onClose,
-  children,
-}: {
-  labelledBy: string;
-  onClose: () => void;
-  children: ReactNode;
-}) {
-  const ref = useRef<HTMLDialogElement>(null);
-  useEffect(() => {
-    const node = ref.current;
-    if (node && !node.open) node.showModal();
-    return () => node?.close();
-  }, []);
-  return (
-    <dialog ref={ref} className="sheet" aria-labelledby={labelledBy} onClose={onClose}>
-      <div className="sheet-card">{children}</div>
-    </dialog>
-  );
-}
-
-function Pill({
-  active,
-  onClick,
-  label,
-  category,
-}: {
-  active: boolean;
-  onClick: () => void;
-  label: string;
-  category?: CategoryId;
-}) {
-  return (
-    <button
-      type="button"
-      role="tab"
-      aria-selected={active}
-      className={`pill${active ? " is-on" : ""}`}
-      data-category={category}
-      onClick={onClick}
-    >
-      {label}
-    </button>
-  );
-}
-
-function TermCard({
-  term,
-  density,
-  known,
-  starred,
-  masteredAt,
-  highlight,
-  showCategory,
-  onKnown,
-  onStar,
-  onCopy,
-}: {
-  term: Term;
-  density: Density;
-  known: boolean;
-  starred: boolean;
-  masteredAt?: string;
-  highlight: boolean;
-  showCategory: boolean;
-  onKnown: (known: boolean) => void;
-  onStar: () => void;
-  onCopy: (mode: "term" | "full") => void;
-}) {
-  const category = CATEGORY_BY_ID[term.category];
-  return (
-    <article
-      id={`term-${term.id}`}
-      className={`term${density === "compact" ? " is-compact" : ""}${highlight ? " is-highlight" : ""}`}
-      data-term-id={term.id}
-      data-category={term.category}
-      data-known={known ? "true" : "false"}
-    >
-      <div className="term-top">
-        <label className="known-toggle">
-          <input
-            type="checkbox"
-            checked={known}
-            onChange={(event) => onKnown(event.target.checked)}
-            aria-label={known ? `Restore ${term.term} to learning` : `Mark ${term.term} as known`}
-          />
-          <span>{known ? "Known" : "Mark known"}</span>
-        </label>
-        <div className="term-tools">
-          <button type="button" className={`star-btn${starred ? " is-on" : ""}`} onClick={onStar} aria-pressed={starred} aria-label={starred ? `Unstar ${term.term}` : `Star ${term.term}`}>
-            {starred ? "Starred" : "Star"}
-          </button>
-          <button type="button" className="ghost-btn" onClick={() => onCopy("term")}>
-            Copy
-          </button>
-          <button type="button" className="ghost-btn" onClick={() => onCopy("full")}>
-            Copy + meaning
-          </button>
-        </div>
-      </div>
-      <div className="term-heading">
-        <h2>{term.term}</h2>
-        {showCategory ? (
-          <span className="badge" data-category={term.category}>
-            {category.label}
-          </span>
-        ) : null}
-      </div>
-      <p className="meaning">{term.meaning}</p>
-      {density === "cards" ? (
-        <>
-          <p className="example">
-            <strong>Example. </strong>
-            {term.example}
-          </p>
-          <p className="ask">
-            <strong>Ask. </strong>
-            {term.ask}
-          </p>
-        </>
-      ) : null}
-      <p className="meta">
-        <span>{term.added}</span>
-        {known && masteredAt ? <span>Mastered {new Date(masteredAt).toLocaleString()}</span> : null}
-        {term.sourceHref ? (
-          <a href={term.sourceHref} target="_blank" rel="noreferrer">
-            {term.sourceLabel}
-          </a>
-        ) : (
-          <span>{term.sourceLabel}</span>
-        )}
-        {term.alsoInLabel ? (
-          term.alsoInHref ? (
-            <a href={term.alsoInHref} target="_blank" rel="noreferrer">
-              Also: {term.alsoInLabel}
-            </a>
-          ) : (
-            <span>Also: {term.alsoInLabel}</span>
-          )
-        ) : null}
-      </p>
-    </article>
-  );
-}
-
-function Flashcards({
-  title,
-  term,
-  index,
-  total,
-  revealed,
-  known,
-  onClose,
-  onReveal,
-  onPrev,
-  onNext,
-  onKnown,
-  onKeep,
-}: {
-  title: string;
-  term: Term;
-  index: number;
-  total: number;
-  revealed: boolean;
-  known: boolean;
-  onClose: () => void;
-  onReveal: () => void;
-  onPrev: () => void;
-  onNext: () => void;
-  onKnown: () => void;
-  onKeep: () => void;
-}) {
-  const ref = useRef<HTMLDialogElement>(null);
-  useEffect(() => {
-    const node = ref.current;
-    if (node && !node.open) node.showModal();
-    return () => node?.close();
-  }, []);
-
-  return (
-    <dialog ref={ref} className="flash" aria-labelledby="flash-title" onClose={onClose}>
-      <div className="flash-card" data-category={term.category}>
-        <div className="flash-top">
-          <p id="flash-title">
-            {title} · {index + 1} / {total}
-          </p>
-          <button type="button" className="ghost-btn" onClick={onClose}>
-            Close
-          </button>
-        </div>
-        <button type="button" className="flash-face" onClick={onReveal}>
-          <span className="badge" data-category={term.category}>
-            {CATEGORY_BY_ID[term.category].label}
-          </span>
-          <h2>{term.term}</h2>
-          {revealed ? (
-            <>
-              <p>{term.meaning}</p>
-              <p className="example">{term.example}</p>
-              <p className="meta">
-                {term.sourceHref ? (
-                  <a href={term.sourceHref} target="_blank" rel="noreferrer" onClick={(event) => event.stopPropagation()}>
-                    {term.sourceLabel}
-                  </a>
-                ) : (
-                  term.sourceLabel
-                )}
-              </p>
-            </>
-          ) : (
-            <p className="hint">Click or press Space to reveal the definition and source.</p>
-          )}
-        </button>
-        <div className="card-actions">
-          <button type="button" className="ghost-btn" onClick={onPrev} disabled={index === 0}>
-            Previous
-          </button>
-          <button type="button" className="ghost-btn" onClick={onKeep}>
-            Keep learning
-          </button>
-          <button type="button" className="solid-btn" onClick={onKnown} disabled={known}>
-            Mark known
-          </button>
-          <button type="button" className="ghost-btn" onClick={onNext} disabled={index === total - 1}>
-            Next
-          </button>
-        </div>
-      </div>
-    </dialog>
   );
 }

@@ -4246,21 +4246,6 @@
       "originalIndex": 257
     },
     {
-      "id": "nineslice-2",
-      "sourceId": "nineslice",
-      "term": "9-slice",
-      "group": "ui",
-      "category": "ui-media",
-      "added": "Dec 15, 2026",
-      "source": "crewdec15",
-      "sourceLabel": "Crew finished-task notes from Stark, Chiana, and Pilot, Dec 14–15, 2026",
-      "sourceHref": "",
-      "meaning": "Splitting a frame image into 9 pieces so its corners stay crisp while the edges and middle stretch or tile to any size.",
-      "example": "The walnut nameplate is 9-sliced so it fits long and short names without warping the corners.",
-      "ask": "Make this frame 9-slice ready so it can resize without distorting the corners.",
-      "originalIndex": 258
-    },
-    {
       "id": "e164",
       "term": "E.164",
       "group": "systems",

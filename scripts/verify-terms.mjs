@@ -13,15 +13,54 @@ const errors = [];
 const terms = data.terms ?? [];
 const sources = data.sources ?? {};
 
+const REQUIRED_FIELDS = ["id", "term", "category", "meaning", "example", "ask", "source", "sourceLabel"];
+const ALLOWED_FIELDS = new Set([
+  "id",
+  "sourceId",
+  "term",
+  "group",
+  "category",
+  "added",
+  "source",
+  "sourceLabel",
+  "sourceHref",
+  "alsoIn",
+  "alsoInLabel",
+  "alsoInHref",
+  "meaning",
+  "example",
+  "ask",
+  "originalIndex",
+]);
+
 if (terms.length < 404) errors.push(`Expected at least 404 terms, found ${terms.length}`);
 
 const ids = terms.map((t) => t.id);
 const unique = new Set(ids);
 if (unique.size !== ids.length) errors.push("Duplicate term IDs found");
 
+const names = new Map();
 for (const term of terms) {
-  for (const field of ["id", "term", "category", "meaning", "example", "ask", "source", "sourceLabel"]) {
+  const name = String(term.term ?? "")
+    .trim()
+    .toLowerCase();
+  if (!name) continue;
+  const seen = names.get(name) ?? [];
+  seen.push(term.id);
+  names.set(name, seen);
+}
+for (const [name, termIds] of names) {
+  if (termIds.length > 1) {
+    errors.push(`Duplicate term name "${name}" used by ${termIds.join(", ")}`);
+  }
+}
+
+for (const term of terms) {
+  for (const field of REQUIRED_FIELDS) {
     if (!term[field] && term[field] !== "") errors.push(`Term ${term.id} missing ${field}`);
+  }
+  for (const field of Object.keys(term)) {
+    if (!ALLOWED_FIELDS.has(field)) errors.push(`Term ${term.id} has unknown field ${field}`);
   }
   if (!(term.source in sources)) errors.push(`Term ${term.id} source ${term.source} missing from sources map`);
   if (sources[term.source] && sources[term.source].href !== term.sourceHref) {
@@ -60,5 +99,5 @@ if (errors.length) {
 }
 
 console.log(
-  `Verified ${terms.length} terms, ${unique.size} unique IDs, ${Object.keys(sources).length} sources.`,
+  `Verified ${terms.length} terms, ${unique.size} unique IDs, ${names.size} unique names, ${Object.keys(sources).length} sources.`,
 );
