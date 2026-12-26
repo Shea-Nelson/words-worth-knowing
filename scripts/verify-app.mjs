@@ -1,7 +1,18 @@
 #!/usr/bin/env node
 import { chromium } from "playwright";
 import { spawn } from "node:child_process";
+import { readFile } from "node:fs/promises";
+import { dirname, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
 import { setTimeout as delay } from "node:timers/promises";
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const glossary = JSON.parse(await readFile(resolve(root, "data/terms.json"), "utf8"));
+const expectedCount = Array.isArray(glossary.terms) ? glossary.terms.length : 0;
+
+if (!expectedCount) {
+  throw new Error("data/terms.json has no terms to verify");
+}
 
 const preview = spawn("npx", ["vite", "preview", "--host", "127.0.0.1", "--port", "4173", "--strictPort"], {
   stdio: "pipe",
@@ -31,7 +42,7 @@ try {
   await page.goto("http://127.0.0.1:4173/words-worth-knowing/", { waitUntil: "networkidle" });
 
   const rendered = await page.locator("[data-term-id]").count();
-  if (rendered !== 408) fail(`Expected 408 rendered terms, found ${rendered}`);
+  if (rendered !== expectedCount) fail(`Expected ${expectedCount} rendered terms, found ${rendered}`);
 
   const target = page.locator('[data-term-id="goodhart"]');
   await target.locator('input[type="checkbox"]').click();
@@ -41,7 +52,10 @@ try {
   }
 
   const remaining = await page.locator("[data-term-id]").count();
-  if (remaining !== 407) fail(`Expected 407 learning terms after check-off, found ${remaining}`);
+  const expectedRemaining = expectedCount - 1;
+  if (remaining !== expectedRemaining) {
+    fail(`Expected ${expectedRemaining} learning terms after check-off, found ${remaining}`);
+  }
 
   await page.getByRole("tab", { name: /Known 1/ }).click();
   const knownCount = await page.locator("[data-term-id]").count();
@@ -55,12 +69,14 @@ try {
   if ((await page.locator("[data-term-id]").count()) !== 1) fail("Known state did not persist after reload");
 
   await page.locator('[data-term-id="goodhart"] input[type="checkbox"]').click();
-  await page.getByRole("tab", { name: /Learning 408/ }).click();
-  if ((await page.locator("[data-term-id]").count()) !== 408) fail("Unchecking did not restore the term");
+  await page.getByRole("tab", { name: new RegExp(`Learning ${expectedCount}`) }).click();
+  if ((await page.locator("[data-term-id]").count()) !== expectedCount) fail("Unchecking did not restore the term");
   if (!(await page.locator('[data-term-id="goodhart"]').count())) fail("Restored term missing from learning list");
 
   await browser.close();
-  console.log("App verification passed: 408 terms render, known tracking persists, uncheck restores.");
+  console.log(
+    `App verification passed: ${expectedCount} terms render, known tracking persists, uncheck restores.`,
+  );
 } catch (error) {
   console.error(error);
   process.exitCode = 1;
