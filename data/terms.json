@@ -547,6 +547,18 @@
     "yt-7k6zDKM5nJI": {
       "label": "Brighter with Herbert: Uber's Entire Robotaxi Lead Over Tesla Is 2 Cents, Dec 25, 2026 (auto-captions)",
       "href": "https://www.youtube.com/watch?v=7k6zDKM5nJI"
+    },
+    "yt-4oDvvS3Yjcs": {
+      "label": "Louis Rossmann: Rockstar files DMCA takedown for playing your own GTA VI copy on PC, Dec 25, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=4oDvvS3Yjcs"
+    },
+    "yt-ILOnf8ZRgcY": {
+      "label": "Louis Rossmann: PlayStation's new policy allows AI training on players' data and lists no opt out, Dec 27, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=ILOnf8ZRgcY"
+    },
+    "yt--XTJ6clj_GM": {
+      "label": "AI Search: GPT Ada, Opus 5.6, cancer fraud, AI weddings, Anthropic controversy, Kimi K3.2, Ling 3.3: AI NEWS, Dec 26, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=-XTJ6clj_GM"
     }
   },
   "terms": [
@@ -6554,6 +6566,62 @@
       "sourceLabel": "Syntax: LLMs Explained: Tokens, Embeddings, Transformers and More, Jul 10, 2026 (manual English subtitles)",
       "sourceHref": "https://www.youtube.com/watch?v=YmLp8qe87A0",
       "originalIndex": -24
+    },
+    {
+      "id": "interopexemption",
+      "term": "Interoperability exemption (DMCA §1201(f))",
+      "meaning": "A DMCA rule that lets someone get around a technical lock when the purpose is to make an independently created program work with other programs, and only to the extent that doing so is not itself copyright infringement.",
+      "example": "Louis argued that Vodka, a tool meant to run a legally purchased Xbox copy of GTA VI on a PC without shipping the game's files, fits this exemption, and that Take-Two still had GitHub take the repository down.",
+      "ask": "Ask whether the tool is only enabling a purchased program to work on other hardware, or whether it is distributing the protected work itself.",
+      "group": "security",
+      "category": "security",
+      "added": "Dec 27, 2026",
+      "source": "yt-4oDvvS3Yjcs",
+      "sourceLabel": "Louis Rossmann: Rockstar files DMCA takedown for playing your own GTA VI copy on PC, Dec 25, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=4oDvvS3Yjcs",
+      "originalIndex": -25
+    },
+    {
+      "id": "retroactivepolicy",
+      "term": "Retroactive privacy-policy change",
+      "meaning": "A company changes how it may use customer data, sets the effective date in the past, and tells people only afterward. By the time the notice arrives, continued use is already treated as acceptance, and there may be no opt-out.",
+      "example": "Sony emailed PlayStation users on Dec 25, 2026 that a privacy policy effective Sep 29, 2026 covers developing and training AI models, and said no action was needed for the change to take effect. Louis said the listed privacy choices did not include turning off AI training.",
+      "ask": "Check the effective date against the notice date, and look for an actual opt-out rather than assuming continued use is informed consent.",
+      "group": "security",
+      "category": "security",
+      "added": "Dec 27, 2026",
+      "source": "yt-ILOnf8ZRgcY",
+      "sourceLabel": "Louis Rossmann: PlayStation's new policy allows AI training on players' data and lists no opt out, Dec 27, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
+      "originalIndex": -26
+    },
+    {
+      "id": "duplexvoice",
+      "term": "Full-duplex voice (duplex speech)",
+      "meaning": "A spoken interface that can listen and talk at the same time, so a conversation can continue naturally, including while a separate agent does a longer task in the background.",
+      "example": "AI Search described Meta's Muse Realtime Voice as keeping a natural conversation going while another agent checked flight options and rebooking.",
+      "ask": "Ask whether the voice system can keep talking while background work runs, or whether it must stop and wait for each task to finish.",
+      "group": "ai",
+      "category": "ai",
+      "added": "Dec 27, 2026",
+      "source": "yt--XTJ6clj_GM",
+      "sourceLabel": "AI Search: GPT Ada, Opus 5.6, cancer fraud, AI weddings, Anthropic controversy, Kimi K3.2, Ling 3.3: AI NEWS, Dec 26, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=-XTJ6clj_GM",
+      "originalIndex": -27
+    },
+    {
+      "id": "pointtracking",
+      "term": "Point tracking",
+      "meaning": "Following chosen points on objects through a video, including when the object is briefly hidden, and sometimes separating real object motion from motion caused only by the camera.",
+      "example": "CoWTracker2 was described as tracking selected points through occlusion and telling object motion apart from camera motion. ActionMeshV2 was described as animating a 3D object by tracking points on its surface.",
+      "ask": "Ask whether the tracker follows the object itself or just pixels that move because the camera moved.",
+      "group": "ai",
+      "category": "ai",
+      "added": "Dec 27, 2026",
+      "source": "yt--XTJ6clj_GM",
+      "sourceLabel": "AI Search: GPT Ada, Opus 5.6, cancer fraud, AI weddings, Anthropic controversy, Kimi K3.2, Ling 3.3: AI NEWS, Dec 26, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=-XTJ6clj_GM",
+      "originalIndex": -28
     }
   ]
 }
