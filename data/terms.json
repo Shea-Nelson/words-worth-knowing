@@ -631,6 +631,10 @@
     "dec28": {
       "label": "@poteto, Dec 28, 2026",
       "href": "https://x.com/poteto/status/2137630422595231887"
+    },
+    "wikiidempotence": {
+      "label": "Wikipedia: Idempotence",
+      "href": "https://en.wikipedia.org/wiki/Idempotence"
     }
   },
   "terms": [
@@ -7131,6 +7135,20 @@
       "sourceLabel": "@poteto, Dec 28, 2026",
       "sourceHref": "https://x.com/poteto/status/2137630422595231887",
       "originalIndex": -59
+    },
+    {
+      "id": "idempotent",
+      "term": "Idempotent",
+      "group": "systems",
+      "category": "engineering",
+      "source": "wikiidempotence",
+      "meaning": "An operation is idempotent when running it again gives the same result, with no duplicates.",
+      "example": "Updating the existing Ocarina of Time entry instead of adding a second one.",
+      "ask": "Make this update idempotent: if the entry already exists, update it instead of adding a duplicate.",
+      "added": "Dec 29, 2026",
+      "sourceLabel": "Wikipedia: Idempotence",
+      "sourceHref": "https://en.wikipedia.org/wiki/Idempotence",
+      "originalIndex": -60
     }
   ]
 }
