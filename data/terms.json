@@ -635,6 +635,14 @@
     "wikiidempotence": {
       "label": "Wikipedia: Idempotence",
       "href": "https://en.wikipedia.org/wiki/Idempotence"
+    },
+    "yt-efMOtnaQnpk": {
+      "label": "Nick Norwitz MD PhD: The Fastest Way to Reverse Insulin Resistance, Dec 28, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=efMOtnaQnpk"
+    },
+    "yt-zXuL79mEgyE": {
+      "label": "Nick Norwitz MD PhD: My 8-minute Trick to Heal My Gut and Brain, Dec 27, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=zXuL79mEgyE"
     }
   },
   "terms": [
@@ -7149,6 +7157,104 @@
       "sourceLabel": "Wikipedia: Idempotence",
       "sourceHref": "https://en.wikipedia.org/wiki/Idempotence",
       "originalIndex": -60
+    },
+    {
+      "id": "selectiveinsulinresistance",
+      "term": "Selective insulin resistance",
+      "group": "science",
+      "category": "science-econ",
+      "added": "Dec 29, 2026",
+      "source": "yt-efMOtnaQnpk",
+      "sourceLabel": "Nick Norwitz MD PhD: The Fastest Way to Reverse Insulin Resistance, Dec 28, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=efMOtnaQnpk",
+      "meaning": "Insulin resistance that is not uniform. Some insulin signals weaken more than others. In the liver, the signal to stop making glucose can fail while the signal to make fat from carbohydrate still works, so the liver releases extra glucose and stores extra fat.",
+      "example": "Nick Norwitz said that after a carbohydrate meal, insulin normally tells muscle to take up glucose, tells the liver to stop making glucose, and tells the liver to make fat. In insulin resistance, the first two responses weaken more than the third.",
+      "ask": "Which insulin signal is failing here, and which one is still getting through?",
+      "originalIndex": -61
+    },
+    {
+      "id": "ectopicfat",
+      "term": "Ectopic fat",
+      "group": "science",
+      "category": "science-econ",
+      "added": "Dec 29, 2026",
+      "source": "yt-efMOtnaQnpk",
+      "sourceLabel": "Nick Norwitz MD PhD: The Fastest Way to Reverse Insulin Resistance, Dec 28, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=efMOtnaQnpk",
+      "meaning": "Fat stored in or around organs where it does not belong, such as the liver or pancreas, rather than in ordinary fat tissue. That misplaced fat can interfere with how those organs respond to insulin.",
+      "example": "In the 2011 diet study he described, liver fat fell 30% in the first week alongside a large improvement in liver insulin sensitivity, and pancreatic fat later declined as well.",
+      "ask": "Is the fat being discussed under the skin, or inside an organ such as the liver?",
+      "originalIndex": -62
+    },
+    {
+      "id": "twincyclehypothesis",
+      "term": "Twin cycle hypothesis",
+      "group": "science",
+      "category": "science-econ",
+      "added": "Dec 29, 2026",
+      "source": "yt-efMOtnaQnpk",
+      "sourceLabel": "Nick Norwitz MD PhD: The Fastest Way to Reverse Insulin Resistance, Dec 28, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=efMOtnaQnpk",
+      "meaning": "A proposed sequence for type 2 diabetes in which fat builds up in the liver, the liver becomes insulin resistant and exports more fat, and fat then builds up in and around the pancreas, contributing to beta-cell failure. The two organs are the twins.",
+      "example": "Norwitz used the twin-cycle hypothesis to explain why insulin resistance can be present long before blood sugar rises, and why falling liver and pancreatic fat in the diet study tracked with recovering beta-cell function.",
+      "ask": "Does this explanation connect liver fat to later pancreatic failure, or treat high blood sugar as the first step?",
+      "originalIndex": -63
+    },
+    {
+      "id": "glut4",
+      "term": "GLUT4",
+      "group": "science",
+      "category": "science-econ",
+      "added": "Dec 29, 2026",
+      "source": "yt-efMOtnaQnpk",
+      "sourceLabel": "Nick Norwitz MD PhD: The Fastest Way to Reverse Insulin Resistance, Dec 28, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=efMOtnaQnpk",
+      "meaning": "A glucose transporter that moves to the muscle cell membrane and lets glucose enter the muscle. Insulin normally helps recruit it. Muscle contraction can also move GLUT4 to the membrane through a route that does not depend on insulin.",
+      "example": "He compared insulin to the usual key that opens the door for glucose, and exercise to a back door. He said a short walk after a meal can use that route, and that muscle can stay more insulin sensitive for about 24 to 48 hours afterward.",
+      "ask": "Is glucose entering muscle because of insulin, because of contraction, or both?",
+      "originalIndex": -64
+    },
+    {
+      "id": "resistantstarch",
+      "term": "Resistant starch",
+      "group": "science",
+      "category": "science-econ",
+      "added": "Dec 29, 2026",
+      "source": "yt-efMOtnaQnpk",
+      "sourceLabel": "Nick Norwitz MD PhD: The Fastest Way to Reverse Insulin Resistance, Dec 28, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=efMOtnaQnpk",
+      "meaning": "Starch that resists digestion in the small intestine, reaches the colon, and can feed gut microbes. Cooking a potato and then cooling it encourages some starch to form crystal-like structures that digestive enzymes struggle to break down.",
+      "example": "He suggested cooking potatoes and then cooling them, then reheating gently or making potato salad with vinegar, so more of the starch becomes resistant starch.",
+      "ask": "Was this starch digested as ordinary starch, or did cooling change how much of it reaches the colon?",
+      "originalIndex": -65
+    },
+    {
+      "id": "vagusnerve",
+      "term": "Vagus nerve",
+      "group": "science",
+      "category": "science-econ",
+      "added": "Dec 29, 2026",
+      "source": "yt-zXuL79mEgyE",
+      "sourceLabel": "Nick Norwitz MD PhD: My 8-minute Trick to Heal My Gut and Brain, Dec 27, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=zXuL79mEgyE",
+      "meaning": "A major nerve that connects the brain stem with organs including the gut. It carries signals in both directions. Vagus nerve stimulation uses small electrical impulses, sometimes from a device at the neck, to activate that pathway.",
+      "example": "In a Cell Host & Microbe study of 11 patients with drug-resistant epilepsy, neck-device vagus nerve stimulation was linked to changes in gut bacteria such as Akkermansia. The description says 6 of 11 had at least 50% fewer seizures.",
+      "ask": "Is the claimed gut or brain effect coming through the vagus nerve, and how large was the human group?",
+      "originalIndex": -66
+    },
+    {
+      "id": "akkermansia",
+      "term": "Akkermansia",
+      "group": "science",
+      "category": "science-econ",
+      "added": "Dec 29, 2026",
+      "source": "yt-zXuL79mEgyE",
+      "sourceLabel": "Nick Norwitz MD PhD: My 8-minute Trick to Heal My Gut and Brain, Dec 27, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=zXuL79mEgyE",
+      "meaning": "A genus of gut bacteria often discussed as beneficial, including for the gut lining. It can produce short-chain fatty acids such as butyrate, which can act as signals between the gut and the rest of the body.",
+      "example": "Norwitz said vagus nerve stimulation increased beneficial gut bacteria such as Akkermansia, and that Akkermansia generates short-chain fatty acids such as butyrate that can signal through the vagus nerve back to the brain.",
+      "ask": "Which bacterium changed, and what signal is it claimed to produce?",
+      "originalIndex": -67
     }
   ]
 }
