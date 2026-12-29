@@ -571,6 +571,66 @@
     "yt-WzSeXPZO9eo": {
       "label": "Matt Palmer: What's new in Grok Bot: Code Mode, apps, tickets and CarPlay, Dec 26, 2026",
       "href": "https://www.youtube.com/watch?v=WzSeXPZO9eo"
+    },
+    "yt-YOy4c4VLJgo": {
+      "label": "Raymond Ibrahim: The Hidden War Against Christians in the Muslim World, Dec 26, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=YOy4c4VLJgo"
+    },
+    "yt-SjXoigU61l0": {
+      "label": "Raymond Ibrahim: Allahu Akbar: What Does the Phrase Really Mean?, Dec 25, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=SjXoigU61l0"
+    },
+    "yt-evYJYBaPDok": {
+      "label": "Thomas DeLauer: 10g of This Drops Cortisol, Ramps up Testosterone (and drops estrogen), Dec 26, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=evYJYBaPDok"
+    },
+    "yt-jSEEqd7lHn4": {
+      "label": "Thomas DeLauer: 1 Tbsp Doubles the Health Benefits of Eggs, Dec 25, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=jSEEqd7lHn4"
+    },
+    "yt-XcPi0iYSzR8": {
+      "label": "Stephen Meyer: Is DNA Evidence of a Designer? A Debate on Cells and Cosmology, Dec 26, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=XcPi0iYSzR8"
+    },
+    "yt-VlzLfhMbykY": {
+      "label": "Stephen Meyer: Is \"We Don't Know\" Enough? Stephen Meyer and James Tour on the Origin of Life, Dec 25, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=VlzLfhMbykY"
+    },
+    "yt-0rGFaMgK-5w": {
+      "label": "Matthew Berman: Can AI Replace My Video Editors?, Dec 25, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=0rGFaMgK-5w"
+    },
+    "yt-dcWOc0OVKZs": {
+      "label": "Matthew Berman: How I Keep AI Working for Hours With One Prompt, Dec 26, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=dcWOc0OVKZs"
+    },
+    "yt-sjfjJHDqlNU": {
+      "label": "Matthew Berman: You’re Probably Overpaying for AI, Dec 25, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=sjfjJHDqlNU"
+    },
+    "yt-aX4Ci62hHLI": {
+      "label": "Matthew Berman: Who Is Local AI Really For?, Dec 25, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=aX4Ci62hHLI"
+    },
+    "yt-marIaGdmOlg": {
+      "label": "Matthew Berman: xQc accidentally taught a prompting masterclass, Dec 27, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=marIaGdmOlg"
+    },
+    "yt-7e_t5bDw1oc": {
+      "label": "Scott Tolinski: When your coding agent piles on code, try this prompt, Dec 26, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=7e_t5bDw1oc"
+    },
+    "dec27": {
+      "label": "@poteto, Dec 27, 2026 (repost of @addyosmani)",
+      "href": "https://x.com/poteto/status/2137075746812371165"
+    },
+    "yt-WTM_bBSWL0Q": {
+      "label": "Dad Saves America: The First Christmas Came at the Perfect Moment in History, Dec 25, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=WTM_bBSWL0Q"
+    },
+    "dec28": {
+      "label": "@poteto, Dec 28, 2026",
+      "href": "https://x.com/poteto/status/2137630422595231887"
     }
   },
   "terms": [
@@ -6690,6 +6750,387 @@
       "sourceLabel": "Matt Palmer: What's new in Grok Bot: Code Mode, apps, tickets and CarPlay, Dec 26, 2026",
       "sourceHref": "https://www.youtube.com/watch?v=WzSeXPZO9eo",
       "originalIndex": -32
+    },
+    {
+      "id": "apostasy",
+      "term": "Apostasy",
+      "group": "language",
+      "category": "language-logic",
+      "source": "yt-YOy4c4VLJgo",
+      "meaning": "Leaving the religion one belonged to. In some legal systems that treat religious law as state law, apostasy from Islam can be prosecuted, with penalties Ibrahim said can include prison or death.",
+      "example": "On the Dec 8, 2026 taping, Robert Royal raised the case of Said Mansour Rezeq, tried in Egypt for converting from Islam to Christianity. Ibrahim said the man had already been divorced and kept from his child, and that the charge was framed as insulting a heavenly religion.",
+      "ask": "Separate a personal change of faith from a legal charge of apostasy, and ask which law is being applied.",
+      "added": "Dec 26, 2026",
+      "sourceLabel": "Raymond Ibrahim: The Hidden War Against Christians in the Muslim World, Dec 26, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=YOy4c4VLJgo",
+      "originalIndex": -33
+    },
+    {
+      "id": "sharia",
+      "term": "Sharia",
+      "group": "language",
+      "category": "language-logic",
+      "source": "yt-YOy4c4VLJgo",
+      "meaning": "Often translated as Islamic law. Ibrahim glosses the word as the road or pathway: how a person lives and how a society is governed, not only private worship.",
+      "example": "He argued that Western religious liberty usually pictures religion as something done on the side, while Sharia covers daily conduct, family rules, and the treatment of non-Muslims.",
+      "ask": "Ask whether a claim about Sharia is about private worship or about rules for law, family, and public life.",
+      "added": "Dec 26, 2026",
+      "sourceLabel": "Raymond Ibrahim: The Hidden War Against Christians in the Muslim World, Dec 26, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=YOy4c4VLJgo",
+      "originalIndex": -34
+    },
+    {
+      "id": "comparative",
+      "term": "Comparative (grammar)",
+      "group": "language",
+      "category": "language-logic",
+      "source": "yt-SjXoigU61l0",
+      "meaning": "A form that compares one thing with another, such as greater or taller. It differs from a superlative, which marks the highest degree, such as greatest.",
+      "example": "Ibrahim says Allahu Akbar is a comparative, Allah is greater than something, not a superlative meaning only God is great. He says that when it is directed at a non-Muslim, it means Allah is greater than that person's God or faith.",
+      "ask": "Check whether a phrase is comparing two things or declaring the highest degree.",
+      "added": "Dec 26, 2026",
+      "sourceLabel": "Raymond Ibrahim: Allahu Akbar: What Does the Phrase Really Mean?, Dec 25, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=SjXoigU61l0",
+      "originalIndex": -35
+    },
+    {
+      "id": "betaglucuronidase",
+      "term": "Beta-glucuronidase",
+      "group": "science",
+      "category": "science-econ",
+      "source": "yt-evYJYBaPDok",
+      "meaning": "A gut-bacterial enzyme that can undo the liver's packaging of estrogen. If it is active, estrogen that was sent into the intestine in bile can be reactivated and reabsorbed instead of leaving the body.",
+      "example": "DeLauer said the microbiome helps decide whether estrogen is cleared or recycled, and named beta-glucuronidase as the enzyme that deconjugates estrogens and pushes them back into circulation. He linked a more diverse, fiber-fed gut with better clearance.",
+      "ask": "Ask whether a hormone cleared by the liver is actually leaving the body or being reactivated in the gut.",
+      "added": "Dec 26, 2026",
+      "sourceLabel": "Thomas DeLauer: 10g of This Drops Cortisol, Ramps up Testosterone (and drops estrogen), Dec 26, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=evYJYBaPDok",
+      "originalIndex": -36
+    },
+    {
+      "id": "scfa",
+      "term": "Short-chain fatty acids (acetate, propionate, butyrate)",
+      "group": "science",
+      "category": "science-econ",
+      "source": "yt-evYJYBaPDok",
+      "meaning": "Small fats that gut bacteria make when they ferment fiber. They act as signals, not only as leftover fuel. Acetate and propionate are tied to GLP-1 release; butyrate is a fuel for the gut lining and is discussed for stress and inflammation.",
+      "example": "For GLP-1 he pointed to inulin, fructooligosaccharides, and resistant starch. For cortisol he pointed to butyrate sources such as lentils, resistant starch, and ghee.",
+      "ask": "Name which short-chain fatty acid a fiber is supposed to raise, and what signal that fatty acid is claimed to send.",
+      "added": "Dec 26, 2026",
+      "sourceLabel": "Thomas DeLauer: 10g of This Drops Cortisol, Ramps up Testosterone (and drops estrogen), Dec 26, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=evYJYBaPDok",
+      "originalIndex": -37
+    },
+    {
+      "id": "gutbrainaxis",
+      "term": "Gut-brain axis",
+      "group": "science",
+      "category": "science-econ",
+      "source": "yt-evYJYBaPDok",
+      "meaning": "Two-way communication between the gut, including its microbes and immune signals, and the brain and stress systems. Diet can change that signaling without acting on a gland directly.",
+      "example": "He said fiber shapes the microbial environment that talks to the hypothalamic-pituitary-adrenal axis, the system that controls cortisol, rather than acting on the adrenal glands directly.",
+      "ask": "Ask whether a food is claimed to act on an organ directly or through gut-to-brain signaling.",
+      "added": "Dec 26, 2026",
+      "sourceLabel": "Thomas DeLauer: 10g of This Drops Cortisol, Ramps up Testosterone (and drops estrogen), Dec 26, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=evYJYBaPDok",
+      "originalIndex": -38
+    },
+    {
+      "id": "autophagy",
+      "term": "Autophagy",
+      "group": "science",
+      "category": "science-econ",
+      "source": "yt-jSEEqd7lHn4",
+      "meaning": "The cell's cleanup and recycling process, in which it breaks down worn parts and reuses them. Fasting, calorie restriction, and exercise are common ways people say it is switched on.",
+      "example": "DeLauer said oleuropein in extra-virgin olive oil triggers autophagy through the AMPK pathway, and recommended cooking eggs in that oil.",
+      "ask": "Ask what is being recycled inside the cell, and what evidence shows the food or habit turns that process on.",
+      "added": "Dec 26, 2026",
+      "sourceLabel": "Thomas DeLauer: 1 Tbsp Doubles the Health Benefits of Eggs, Dec 25, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=jSEEqd7lHn4",
+      "originalIndex": -39
+    },
+    {
+      "id": "pparalpha",
+      "term": "PPAR-alpha",
+      "group": "science",
+      "category": "science-econ",
+      "source": "yt-jSEEqd7lHn4",
+      "meaning": "A receptor that acts like a switch for burning fat. When it is activated, the body increases the machinery that oxidizes fatty acids for fuel.",
+      "example": "He said carvacrol in oregano and thymol in thyme activate PPAR-alpha, and that rosemary's carnosic and rosmarinic acids hit the same family less strongly.",
+      "ask": "Ask which compound is claimed to activate PPAR-alpha, and whether that was shown in people or only in lab work.",
+      "added": "Dec 26, 2026",
+      "sourceLabel": "Thomas DeLauer: 1 Tbsp Doubles the Health Benefits of Eggs, Dec 25, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=jSEEqd7lHn4",
+      "originalIndex": -40
+    },
+    {
+      "id": "hiddenness",
+      "term": "Hiddenness of God",
+      "group": "language",
+      "category": "language-logic",
+      "source": "yt-XcPi0iYSzR8",
+      "meaning": "The objection that if God exists, God would make that existence obvious, so widespread nonbelief or divine silence counts against God.",
+      "example": "Piers Morgan asked Stephen Meyer why God does not reveal himself. Meyer said he is less sympathetic to what is sometimes called the hiddenness objection, and answered from the information-processing systems inside the cell.",
+      "ask": "Ask whether the claim is that God is absent, or that the evidence offered is indirect rather than a direct appearance.",
+      "added": "Dec 27, 2026",
+      "sourceLabel": "Stephen Meyer: Is DNA Evidence of a Designer? A Debate on Cells and Cosmology, Dec 26, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=XcPi0iYSzR8",
+      "originalIndex": -41
+    },
+    {
+      "id": "pascalwager",
+      "term": "Pascal's wager",
+      "group": "language",
+      "category": "language-logic",
+      "source": "yt-XcPi0iYSzR8",
+      "meaning": "Blaise Pascal's 17th-century argument that it can be rational to wager on God because a possible infinite gain outweighs a finite earthly cost. Critics say the wager does not choose among rival gods, and that belief is not a simple choice.",
+      "example": "Matt Dillahunty said Pascal agreed belief is not a choice, and that the wager contrasted a specific version of God with disbelief in that version, so it is not a no-lose bet. Meyer said questions of comfort or a wager are best set aside in favor of evidence.",
+      "ask": "Ask which God the wager is about, and whether the speaker is offering evidence or only a bet.",
+      "added": "Dec 27, 2026",
+      "sourceLabel": "Stephen Meyer: Is DNA Evidence of a Designer? A Debate on Cells and Cosmology, Dec 26, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=XcPi0iYSzR8",
+      "originalIndex": -42
+    },
+    {
+      "id": "specifiedinfo",
+      "term": "Specified information (functional specificity)",
+      "group": "science",
+      "category": "science-econ",
+      "source": "yt-XcPi0iYSzR8",
+      "meaning": "Information that is both complex or improbable and functionally specific: arranged to do a job, not merely ordered or merely random. Meyer argues this combination is what intelligence is known to produce.",
+      "example": "Meyer told Dillahunty that DNA is not merely analogous to digital code, because it has complexity or improbability plus functional specificity. In the Tour discussion he said intelligence is the only cause now known to produce specified information.",
+      "ask": "Ask whether a pattern is only complicated, or also specified for a function, and what cause is known to produce that combination.",
+      "added": "Dec 27, 2026",
+      "sourceLabel": "Stephen Meyer: Is DNA Evidence of a Designer? A Debate on Cells and Cosmology, Dec 26, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=XcPi0iYSzR8",
+      "originalIndex": -43,
+      "alsoIn": "yt-VlzLfhMbykY",
+      "alsoInLabel": "Stephen Meyer: Is \"We Don't Know\" Enough? Stephen Meyer and James Tour on the Origin of Life, Dec 25, 2026 (auto-captions)",
+      "alsoInHref": "https://www.youtube.com/watch?v=VlzLfhMbykY"
+    },
+    {
+      "id": "bgv",
+      "term": "Borde–Guth–Vilenkin theorem",
+      "group": "science",
+      "category": "science-econ",
+      "source": "yt-XcPi0iYSzR8",
+      "meaning": "A cosmological theorem, associated with Arvind Borde, Alan Guth, and Alexander Vilenkin, that Meyer says shows an expanding universe cannot be extended infinitely into the past, so it had a beginning. Whether that is the consensus reading is disputed.",
+      "example": "Meyer cited a forthcoming Inference article by Bruce Gordon and said Vilenkin insisted the theorem shows a beginning. Dillahunty cited a study in which 68% held Big Bang cosmology as evolution from a hot dense state, which he said says nothing about an absolute beginning of time.",
+      "ask": "Ask whether a model describes expansion from a hot dense state, or claims an absolute beginning of time.",
+      "added": "Dec 27, 2026",
+      "sourceLabel": "Stephen Meyer: Is DNA Evidence of a Designer? A Debate on Cells and Cosmology, Dec 26, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=XcPi0iYSzR8",
+      "originalIndex": -44
+    },
+    {
+      "id": "causesnow",
+      "term": "Causes now in operation",
+      "group": "science",
+      "category": "science-econ",
+      "source": "yt-VlzLfhMbykY",
+      "meaning": "Charles Lyell's rule for historical science: explain a past event by causes that are known, in the present, to produce that kind of effect. Meyer applies it to the origin of biological information.",
+      "example": "Meyer said he took the principle from Lyell and from Darwin's historical method, asked what cause now in operation builds specified information, and answered that the known cause is intelligence.",
+      "ask": "Ask which present cause is known to produce the past effect being explained.",
+      "added": "Dec 27, 2026",
+      "sourceLabel": "Stephen Meyer: Is \"We Don't Know\" Enough? Stephen Meyer and James Tour on the Origin of Life, Dec 25, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=VlzLfhMbykY",
+      "originalIndex": -45
+    },
+    {
+      "id": "investigator",
+      "term": "Investigator interference",
+      "group": "science",
+      "category": "science-econ",
+      "source": "yt-VlzLfhMbykY",
+      "meaning": "The researcher's own choices in an origin-of-life simulation: purifying reagents, setting proportions and conditions, and selecting the desired product for the next step. Meyer treats those choices as intelligent input, not as undirected chemistry.",
+      "example": "Meyer said prebiotic experiments follow complicated recipes and that at every step the investigator excludes options and elects another, encoding information that moves the run in a modestly life-friendly direction.",
+      "ask": "Ask which steps in a simulation were chosen by the experimenter rather than produced by the chemistry alone.",
+      "added": "Dec 27, 2026",
+      "sourceLabel": "Stephen Meyer: Is \"We Don't Know\" Enough? Stephen Meyer and James Tour on the Origin of Life, Dec 25, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=VlzLfhMbykY",
+      "originalIndex": -46
+    },
+    {
+      "id": "jevons",
+      "term": "Jevons paradox",
+      "group": "science",
+      "category": "science-econ",
+      "source": "yt-0rGFaMgK-5w",
+      "meaning": "When a resource or a task gets cheaper or more efficient, people often use more of it, so total use can rise instead of fall.",
+      "example": "Matthew Berman said cheaper AI editing can mean more videos, more channels, and probably more editors, because the mechanical part of editing costs less time.",
+      "ask": "If this gets cheaper, will we do less of it, or will we do so much more that the total effort grows?",
+      "added": "Dec 28, 2026",
+      "sourceLabel": "Matthew Berman: Can AI Replace My Video Editors?, Dec 25, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=0rGFaMgK-5w",
+      "originalIndex": -47
+    },
+    {
+      "id": "agentloop",
+      "term": "Agent loop (trigger, action, end goal)",
+      "group": "ai",
+      "category": "ai",
+      "source": "yt-dcWOc0OVKZs",
+      "meaning": "A setup that lets an agent keep working without a person prompting each step. It needs a trigger to start, an action it repeats, and an end goal so it stops.",
+      "example": "Berman described a 1:00 a.m. documentation sweep that updates docs and opens a pull request, a loop that keeps optimizing until every page loads in under 50 milliseconds, and a nightly production-error sweep that writes fixes and submits pull requests.",
+      "ask": "What starts this loop, what does it repeat, and what condition tells it to stop?",
+      "added": "Dec 28, 2026",
+      "sourceLabel": "Matthew Berman: How I Keep AI Working for Hours With One Prompt, Dec 26, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=dcWOc0OVKZs",
+      "originalIndex": -48
+    },
+    {
+      "id": "planexecroute",
+      "term": "Planning-versus-execution routing",
+      "group": "ai",
+      "category": "ai",
+      "source": "yt-sjfjJHDqlNU",
+      "meaning": "Using a stronger, more expensive model to plan and write a spec, then a cheaper model that is good enough to carry out that spec. A strong model can optionally review the result.",
+      "example": "Berman's coding version: a frontier model decides the design and writes the spec, a cheaper coding model implements it, and the frontier model can review the pull request. He applies the same split to documents and spreadsheets, and says not to use the highest thinking level for easy tasks.",
+      "ask": "Which part of this job is planning, and which part is execution that a cheaper model could do from a spec?",
+      "added": "Dec 28, 2026",
+      "sourceLabel": "Matthew Berman: You’re Probably Overpaying for AI, Dec 25, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=sjfjJHDqlNU",
+      "originalIndex": -49
+    },
+    {
+      "id": "datasovereignty",
+      "term": "Data sovereignty",
+      "group": "ai",
+      "category": "ai",
+      "source": "yt-aX4Ci62hHLI",
+      "meaning": "Keeping control of your data by running the work yourself, instead of sending it to a hosted service that stores it and sets the access rules.",
+      "example": "Berman said local AI keeps documents on your own machine and still works if the internet is disconnected, but he still uses hosted models for most work. His preferred future is a seamless fallback: local for sensitive or offline work, cloud when more capability is needed.",
+      "ask": "Does this data need to stay on my machine, or is a hosted model acceptable for it?",
+      "added": "Dec 28, 2026",
+      "sourceLabel": "Matthew Berman: Who Is Local AI Really For?, Dec 25, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=aX4Ci62hHLI",
+      "originalIndex": -50
+    },
+    {
+      "id": "showdonttell",
+      "term": "Show, don't describe (reference prompting)",
+      "group": "ai",
+      "category": "ai",
+      "source": "yt-marIaGdmOlg",
+      "meaning": "Giving a model a picture, video, or acted-out example of the thing you want, instead of trying to put every visual or motion detail into words.",
+      "example": "In Berman's account, xQc gave the AI photos of ping-pong tables and filmed himself acting out swings rather than describing the table or the motion. He also asked the AI which moves were missing, set a finish line, and still checked the result himself.",
+      "ask": "Is there a picture or a short demonstration that would show this better than another paragraph of description?",
+      "added": "Dec 28, 2026",
+      "sourceLabel": "Matthew Berman: xQc accidentally taught a prompting masterclass, Dec 27, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=marIaGdmOlg",
+      "originalIndex": -51
+    },
+    {
+      "id": "throwawayproto",
+      "term": "Throwaway prototype",
+      "group": "ai",
+      "category": "ai",
+      "source": "yt-7e_t5bDw1oc",
+      "meaning": "A first implementation built to learn what the real solution should be, then discarded and rebuilt cleanly instead of patched again and again.",
+      "example": "Scott Tolinski quoted Boris Cherny's prompt: \"Knowing everything you know now, scrap this and implement the elegant solution.\" He said this beats asking a coding agent to keep cleaning up code it has piled on.",
+      "ask": "Should we scrap this first attempt and rebuild it from what we learned, rather than keep patching it?",
+      "added": "Dec 28, 2026",
+      "sourceLabel": "Scott Tolinski: When your coding agent piles on code, try this prompt, Dec 26, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=7e_t5bDw1oc",
+      "originalIndex": -52
+    },
+    {
+      "id": "shiftleft",
+      "term": "Shift left",
+      "group": "verify",
+      "category": "engineering",
+      "source": "dec27",
+      "meaning": "When you catch an agent's mistake, fix it and then move the check that would have caught it as early as possible, into a type, lint rule, or failing test, so the agent sees the error itself next time. A line in an instructions file is a request; a failing build is a check.",
+      "example": "If a bot keeps forgetting to put a workout still in the character's stills folder, add a check script that fails on any still in the root folder, instead of adding one more saved prose rule.",
+      "ask": "Fix this and shift left. What could have caught this before I did? Add that, and show me that it fails without your fix.",
+      "added": "Dec 28, 2026",
+      "sourceLabel": "@poteto, Dec 27, 2026 (repost of @addyosmani)",
+      "sourceHref": "https://x.com/poteto/status/2137075746812371165",
+      "originalIndex": -53
+    },
+    {
+      "id": "riemann",
+      "term": "Riemann hypothesis",
+      "group": "science",
+      "category": "science-econ",
+      "source": "yt-WTM_bBSWL0Q",
+      "meaning": "An unsolved claim about the Riemann zeta function: that its nontrivial zeros all lie on one critical line. If true, it tightly describes how the prime numbers are spread out. It is one of the Clay Millennium Prize problems.",
+      "example": "John Papola said AI had allegedly helped solve the Riemann hypothesis about a month earlier, and used a picture of the zeta function's spiral, fingerprint-like pattern as a sign of order in mathematics. That solution claim is his, and it is not treated here as settled.",
+      "ask": "Is this a claim about where the zeta function's zeros sit, and has it actually been proved?",
+      "added": "Dec 28, 2026",
+      "sourceLabel": "Dad Saves America: The First Christmas Came at the Perfect Moment in History, Dec 25, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=WTM_bBSWL0Q",
+      "originalIndex": -54
+    },
+    {
+      "id": "fractal",
+      "term": "Fractal (Mandelbrot set)",
+      "group": "science",
+      "category": "science-econ",
+      "source": "yt-WTM_bBSWL0Q",
+      "meaning": "A shape with detail at every scale, often made by repeating a simple rule. The Mandelbrot set comes from iterating z squared plus c and shows spirals, branches, and smaller copies that are similar but not identical.",
+      "example": "Papola used clips of the Mandelbrot set, and of branching in trees and leaves, to argue that simple mathematical rules produce the kind of complexity seen in nature, which he reads as a mark of a creator.",
+      "ask": "What simple rule is being repeated here, and does the pattern stay the same or only similar as you zoom in?",
+      "added": "Dec 28, 2026",
+      "sourceLabel": "Dad Saves America: The First Christmas Came at the Perfect Moment in History, Dec 25, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=WTM_bBSWL0Q",
+      "originalIndex": -55
+    },
+    {
+      "id": "godel",
+      "term": "Gödel's incompleteness theorems",
+      "group": "logic",
+      "category": "language-logic",
+      "source": "yt-WTM_bBSWL0Q",
+      "meaning": "Kurt Gödel showed that a consistent formal system strong enough to do basic arithmetic cannot prove every truth about itself, and cannot prove its own consistency from inside the system.",
+      "example": "Papola said Gödel found a trap door in systems of logic and mathematics, so that no such system contains all the answers to how it works, and he took that as a reason the universe points beyond itself.",
+      "ask": "Is this system claiming to justify itself from the inside, and what does Gödel say it cannot prove about itself?",
+      "added": "Dec 28, 2026",
+      "sourceLabel": "Dad Saves America: The First Christmas Came at the Perfect Moment in History, Dec 25, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=WTM_bBSWL0Q",
+      "originalIndex": -56
+    },
+    {
+      "id": "paxromana",
+      "term": "Pax Romana",
+      "group": "science",
+      "category": "science-econ",
+      "source": "yt-WTM_bBSWL0Q",
+      "meaning": "The long stretch of relative peace across the Roman Empire, often dated from Augustus in 27 BC to about AD 180. Roads, a shared language, and safer travel let people, goods, and ideas move across the Mediterranean world.",
+      "example": "J. Warner Wallace's cultural fuse, as Papola presented it, says Jesus came when Rome's roads, mail, Greek, and roughly 200 years of peace made it possible for a message to spread. Paul could travel roads that would not have been there 200 years earlier.",
+      "ask": "Did the setting make it easier for this message to travel, and what roads, language, or peace made that possible?",
+      "added": "Dec 28, 2026",
+      "sourceLabel": "Dad Saves America: The First Christmas Came at the Perfect Moment in History, Dec 25, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=WTM_bBSWL0Q",
+      "originalIndex": -57
+    },
+    {
+      "id": "mythmadefact",
+      "term": "Myth made fact",
+      "group": "language",
+      "category": "language-logic",
+      "source": "yt-WTM_bBSWL0Q",
+      "meaning": "C. S. Lewis's phrase for the Christian claim that the story of a dying and rising god, which older myths told as myth, happened as history in Jesus. On that view, resemblance to older myths is expected rather than proof of copying.",
+      "example": "Papola said skeptics treat parallels with Osiris, Dionysus, and other myths as evidence that Christians copied them. He answered with Lewis, and with Justin Martyr, that the rhyming can be a feature: older stories hint at a truth later fulfilled.",
+      "ask": "Does a resemblance to an older story show copying, or could the older story be a myth that this claim says became fact?",
+      "added": "Dec 28, 2026",
+      "sourceLabel": "Dad Saves America: The First Christmas Came at the Perfect Moment in History, Dec 25, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=WTM_bBSWL0Q",
+      "originalIndex": -58
+    },
+    {
+      "id": "elementalskills",
+      "term": "Elemental skills (design principles, project goals, empirical research)",
+      "group": "ai",
+      "category": "ai",
+      "source": "dec28",
+      "meaning": "A tiny set of three skills that let agents make decisions on your behalf: design principles (the lasting rules you use to decide things), project goals (how you measure success for the whole project and each part), and empirical research (checking a new idea against those principles and goals with real tests). Everything else is pushed into code checks, so few written skills are left.",
+      "example": "Instead of piling up hundreds of written rules, a team could keep one design-principles skill and one project-goals skill, and have agents test new ideas against them before asking for a decision.",
+      "ask": "Which of my design principles and project goals does this choice serve, and what test shows it works?",
+      "added": "Dec 29, 2026",
+      "sourceLabel": "@poteto, Dec 28, 2026",
+      "sourceHref": "https://x.com/poteto/status/2137630422595231887",
+      "originalIndex": -59
     }
   ]
 }
