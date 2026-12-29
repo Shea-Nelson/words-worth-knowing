@@ -559,6 +559,18 @@
     "yt--XTJ6clj_GM": {
       "label": "AI Search: GPT Ada, Opus 5.6, cancer fraud, AI weddings, Anthropic controversy, Kimi K3.2, Ling 3.3: AI NEWS, Dec 26, 2026 (auto-captions)",
       "href": "https://www.youtube.com/watch?v=-XTJ6clj_GM"
+    },
+    "yt-5JEVA85SjTg": {
+      "label": "Matt Palmer: Ask Grok Bot to teach you with the Socratic method, Dec 27, 2026",
+      "href": "https://www.youtube.com/watch?v=5JEVA85SjTg"
+    },
+    "yt-i4GLEEn5YgI": {
+      "label": "Benji's AI Playground: MiniMax H3 Enhance Facial Expression With Google GNM Face Mesh, Dec 28, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=i4GLEEn5YgI"
+    },
+    "yt-WzSeXPZO9eo": {
+      "label": "Matt Palmer: What's new in Grok Bot: Code Mode, apps, tickets and CarPlay, Dec 26, 2026",
+      "href": "https://www.youtube.com/watch?v=WzSeXPZO9eo"
     }
   },
   "terms": [
@@ -6622,6 +6634,62 @@
       "sourceLabel": "AI Search: GPT Ada, Opus 5.6, cancer fraud, AI weddings, Anthropic controversy, Kimi K3.2, Ling 3.3: AI NEWS, Dec 26, 2026 (auto-captions)",
       "sourceHref": "https://www.youtube.com/watch?v=-XTJ6clj_GM",
       "originalIndex": -28
+    },
+    {
+      "id": "socraticmethod",
+      "term": "Socratic method",
+      "group": "logic",
+      "category": "language-logic",
+      "source": "yt-5JEVA85SjTg",
+      "meaning": "A way of teaching or examining ideas through a series of questions that lead the learner to explain, test, and improve their own understanding.",
+      "example": "In a clip on Matt Palmer's channel, Lauren Tan suggests asking an AI agent to teach an unfamiliar concept, such as a compiler, using the Socratic method, then building small projects.",
+      "ask": "Teach me what a compiler is using the Socratic method. Ask me one guiding question at a time.",
+      "added": "Dec 29, 2026",
+      "sourceLabel": "Matt Palmer: Ask Grok Bot to teach you with the Socratic method, Dec 27, 2026",
+      "sourceHref": "https://www.youtube.com/watch?v=5JEVA85SjTg",
+      "originalIndex": -29
+    },
+    {
+      "id": "parametricface",
+      "term": "Parametric 3D face model (3D morphable face model)",
+      "group": "ai",
+      "category": "ai",
+      "source": "yt-i4GLEEn5YgI",
+      "meaning": "A 3D model of a face or head whose shape, expression, and pose are controlled by adjustable numbers. Changing expression controls can animate the face while keeping the same person's underlying head shape.",
+      "example": "Benji used Google GNM v4 to extract a 3D head mesh from a video and guide MiniMax H3. He described 253 identity controls for head shape and 383 expression controls for animation.",
+      "ask": "Extract a parametric 3D face mesh from this clip and use its expressions to guide the new character.",
+      "added": "Dec 29, 2026",
+      "sourceLabel": "Benji's AI Playground: MiniMax H3 Enhance Facial Expression With Google GNM Face Mesh, Dec 28, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=i4GLEEn5YgI",
+      "originalIndex": -30
+    },
+    {
+      "id": "personalsoftware",
+      "term": "Personal software",
+      "group": "systems",
+      "category": "engineering",
+      "source": "yt-WzSeXPZO9eo",
+      "meaning": "Software built for one person or a small group to fit their own needs, rather than a general product designed for a large market.",
+      "example": "Matt Palmer described an app he built with Grok Bot for personal tracking, connected back to his bot through webhooks. He called this the intersection of personal software and personal agents.",
+      "ask": "Would a small personal app, connected to my agent, work better here than adapting a general-purpose product?",
+      "added": "Dec 29, 2026",
+      "sourceLabel": "Matt Palmer: What's new in Grok Bot: Code Mode, apps, tickets and CarPlay, Dec 26, 2026",
+      "sourceHref": "https://www.youtube.com/watch?v=WzSeXPZO9eo",
+      "originalIndex": -31
+    },
+    {
+      "id": "webhook",
+      "term": "Webhook",
+      "group": "systems",
+      "category": "engineering",
+      "source": "yt-WzSeXPZO9eo",
+      "meaning": "An automatic message that one program sends to another program's web address when something happens. The receiver does not have to keep checking for new data.",
+      "example": "Matt Palmer described connecting apps built with Grok Bot back to Grok Bot through webhooks, so an event in the app can reach the agent.",
+      "ask": "Can this app send a webhook when a new entry is saved, and which data should that message include?",
+      "added": "Dec 29, 2026",
+      "sourceLabel": "Matt Palmer: What's new in Grok Bot: Code Mode, apps, tickets and CarPlay, Dec 26, 2026",
+      "sourceHref": "https://www.youtube.com/watch?v=WzSeXPZO9eo",
+      "originalIndex": -32
     }
   ]
 }
