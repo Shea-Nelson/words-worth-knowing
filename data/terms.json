@@ -659,6 +659,10 @@
     "yt-5Nptg3C3m9o": {
       "label": "Mickmumpitz: Why would they make these AI tools FREE & LOCAL #02, Dec 26, 2026 (auto-captions)",
       "href": "https://www.youtube.com/watch?v=5Nptg3C3m9o"
+    },
+    "yt-2whUPHtLR6M": {
+      "label": "Daily Dose Of Wisdom: \"There's a Reason These Aren't CANON!\", Dec 30, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=2whUPHtLR6M"
     }
   },
   "terms": [
@@ -7341,6 +7345,62 @@
       "example": "Mickmumpitz showed Comfy Tatami turning a top-down photo of bricks into PBR maps. He advised checking the height map because a stylized stone texture came out inverted.",
       "ask": "Turn this top-down brick photo into a seamless PBR material with color, normal, height, and roughness maps.",
       "originalIndex": -72
+    },
+    {
+      "id": "islamicdilemma",
+      "term": "Islamic dilemma",
+      "group": "logic",
+      "category": "language-logic",
+      "added": "Dec 30, 2026",
+      "source": "yt-2whUPHtLR6M",
+      "sourceLabel": "Daily Dose Of Wisdom: \"There's a Reason These Aren't CANON!\", Dec 30, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=2whUPHtLR6M",
+      "meaning": "An argument that Islam is false on either view of the earlier biblical scriptures. If those scriptures were not corrupted, they contradict Islamic claims about Jesus and revelation. If they were corrupted, the Quran's appeal to them as earlier revelation is undermined. The short form in this clip is: if the Bible has not been corrupted, Islam is false; if the Bible has been corrupted, Islam is false.",
+      "example": "David answered a challenge about biblical corruption by saying, \"If the Bible has not been corrupted, Islam is false. If the Bible's been corrupted, Islam is false. Either way, Islam is false.\" He later said he would run the same dilemma against treating Gnostic substitution stories as the true gospel.",
+      "ask": "State the Islamic dilemma in both branches, and say which earlier scriptures each branch is talking about.",
+      "originalIndex": -73
+    },
+    {
+      "id": "docetism",
+      "term": "Docetism",
+      "group": "language",
+      "category": "language-logic",
+      "added": "Dec 30, 2026",
+      "source": "yt-2whUPHtLR6M",
+      "sourceLabel": "Daily Dose Of Wisdom: \"There's a Reason These Aren't CANON!\", Dec 30, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=2whUPHtLR6M",
+      "meaning": "The view that Jesus only seemed to be human and did not truly become a human being. Because a merely apparent body would not really die, some Docetist and Gnostic writings explained the crucifixion by saying someone else was substituted for him.",
+      "example": "David said the Docetists and the Gnostics concluded that Jesus did not die by crucifixion because they believed he was only divine and did not actually become human, so they claimed someone else was disguised as him.",
+      "ask": "Explain Docetism, and why that view leads some writings to deny that Jesus himself was crucified.",
+      "originalIndex": -74
+    },
+    {
+      "id": "injil",
+      "term": "Injil",
+      "group": "language",
+      "category": "language-logic",
+      "added": "Dec 30, 2026",
+      "source": "yt-2whUPHtLR6M",
+      "sourceLabel": "Daily Dose Of Wisdom: \"There's a Reason These Aren't CANON!\", Dec 30, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=2whUPHtLR6M",
+      "meaning": "The Arabic name used in Islam for the Gospel revealed to Jesus. It is not the same thing as the Quran, and Muslim arguments about preservation often distinguish it from the Quran.",
+      "example": "A Muslim speaker in the clip said that, unlike the Quran, the Torah and the Injil, or the Gospel, were not memorized texts, and asked why David was sure the Bible had not been corrupted.",
+      "ask": "What is the Injil, and how did the speaker contrast it with the Quran?",
+      "originalIndex": -75
+    },
+    {
+      "id": "biblicalcanon",
+      "term": "Biblical canon",
+      "group": "language",
+      "category": "language-logic",
+      "added": "Dec 30, 2026",
+      "source": "yt-2whUPHtLR6M",
+      "sourceLabel": "Daily Dose Of Wisdom: \"There's a Reason These Aren't CANON!\", Dec 30, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=2whUPHtLR6M",
+      "meaning": "The set of writings a religious community accepts as scripture. Writings outside that set can still be old, and they can still be cited in debate, without being treated as part of the Bible.",
+      "example": "The clip is titled \"There's a Reason These Aren't CANON!\" David said the Gnostic and Docetist texts that describe a substitute for Jesus are not in the hands of Christians. The auto-captions end before he finishes \"There's a reason these didn't end up as part of\".",
+      "ask": "What does it mean for a writing to be outside the biblical canon, even if it is an early text?",
+      "originalIndex": -76
     }
   ]
 }
