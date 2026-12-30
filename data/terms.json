@@ -643,6 +643,22 @@
     "yt-zXuL79mEgyE": {
       "label": "Nick Norwitz MD PhD: My 8-minute Trick to Heal My Gut and Brain, Dec 27, 2026 (auto-captions)",
       "href": "https://www.youtube.com/watch?v=zXuL79mEgyE"
+    },
+    "yt-M5pn7z-vQNw": {
+      "label": "Kai Explains: This Free Tool Can Make Your Local AI Inference 83x Faster (NeuralSplice), Dec 25, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=M5pn7z-vQNw"
+    },
+    "yt-1SV4AYubI6A": {
+      "label": "Kai Explains: Anthropic Just Revealed Model 8…., Dec 28, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=1SV4AYubI6A"
+    },
+    "yt-nEkQ_v6_K88": {
+      "label": "Kai Explains: MemKernel | Is This The End of Vector Databases?, Dec 27, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=nEkQ_v6_K88"
+    },
+    "yt-5Nptg3C3m9o": {
+      "label": "Mickmumpitz: Why would they make these AI tools FREE & LOCAL #02, Dec 26, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=5Nptg3C3m9o"
     }
   },
   "terms": [
@@ -7255,6 +7271,76 @@
       "example": "Norwitz said vagus nerve stimulation increased beneficial gut bacteria such as Akkermansia, and that Akkermansia generates short-chain fatty acids such as butyrate that can signal through the vagus nerve back to the brain.",
       "ask": "Which bacterium changed, and what signal is it claimed to produce?",
       "originalIndex": -67
+    },
+    {
+      "id": "kvcache",
+      "term": "KV cache (prompt caching, prefix caching)",
+      "group": "ai",
+      "category": "ai",
+      "added": "Dec 30, 2026",
+      "source": "yt-M5pn7z-vQNw",
+      "sourceLabel": "Kai Explains: This Free Tool Can Make Your Local AI Inference 83x Faster (NeuralSplice), Dec 25, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=M5pn7z-vQNw",
+      "meaning": "Stored intermediate results from the tokens a language model has already read. When a follow-up starts with the same text, the engine reuses this cache and reads only the new part. Changing anything near the beginning of the prompt forces the engine to reprocess everything after that change.",
+      "example": "In a test described by Kai Explains, a follow-up to a 246,000-token chat took 1.13 seconds with a cached prompt and 93.84 seconds without it. A changing header at the start of a system prompt can silently prevent cache reuse.",
+      "ask": "Did that follow-up reuse the KV cache, or did the model read the whole prompt again?",
+      "originalIndex": -68
+    },
+    {
+      "id": "gpukernel",
+      "term": "GPU kernel (kernel fusion)",
+      "group": "ai",
+      "category": "ai",
+      "added": "Dec 30, 2026",
+      "source": "yt-1SV4AYubI6A",
+      "sourceLabel": "Kai Explains: Anthropic Just Revealed Model 8…., Dec 28, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=1SV4AYubI6A",
+      "meaning": "A small program that tells a graphics processor's many parallel workers how to perform one computation, such as multiplying matrices. Kernel fusion combines several steps into one kernel to reduce overhead. It is different from an operating system kernel.",
+      "example": "Kai Explains described an SGLang rewrite that merged many kernels into one per model layer. On eight data-center GPUs, the same model went from 517 to 1,109 tokens per second.",
+      "ask": "Would better GPU kernels speed up reading the prompt, writing the answer, or neither on this hardware?",
+      "originalIndex": -69
+    },
+    {
+      "id": "memorypoisoning",
+      "term": "Memory poisoning (AI agent)",
+      "group": "security",
+      "category": "security",
+      "added": "Dec 30, 2026",
+      "source": "yt-nEkQ_v6_K88",
+      "sourceLabel": "Kai Explains: MemKernel | Is This The End of Vector Databases?, Dec 27, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=nEkQ_v6_K88",
+      "meaning": "Saving false or malicious information into an AI agent's long-term memory, where it can influence later conversations. It differs from a one-off prompt injection because the bad instruction or fact can persist after the original chat ends.",
+      "example": "Kai Explains cited research in which instructions hidden in content read by agents were saved to memory about half the time; 41% of those saved instructions changed the agent's behavior in a later session.",
+      "ask": "Where did this saved memory come from: me, the assistant, or an untrusted tool?",
+      "originalIndex": -70
+    },
+    {
+      "id": "alphamatting",
+      "term": "Alpha matting (alpha matte)",
+      "group": "ui",
+      "category": "ui-media",
+      "added": "Dec 30, 2026",
+      "source": "yt-5Nptg3C3m9o",
+      "sourceLabel": "Mickmumpitz: Why would they make these AI tools FREE & LOCAL #02, Dec 26, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=5Nptg3C3m9o",
+      "meaning": "Separating a foreground subject from its background while recording partial transparency, stored as an alpha channel. Unlike a hard cutout mask, an alpha matte can preserve soft edges, individual hairs, and see-through areas.",
+      "example": "Mickmumpitz compared background-removal tools: BiRefNet V2 kept fine hair best in still images, while LTX Alpha Gen produced the most stable, flicker-free edges in video.",
+      "ask": "Create an alpha matte for this clip that keeps the hair edges and doesn't flicker between frames.",
+      "originalIndex": -71
+    },
+    {
+      "id": "pbrmaterial",
+      "term": "Physically based rendering (PBR material)",
+      "group": "ai",
+      "category": "ai",
+      "added": "Dec 30, 2026",
+      "source": "yt-5Nptg3C3m9o",
+      "sourceLabel": "Mickmumpitz: Why would they make these AI tools FREE & LOCAL #02, Dec 26, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=5Nptg3C3m9o",
+      "meaning": "A way of rendering 3D surfaces by approximating how real materials respond to light. A PBR material uses several maps, such as color, surface bumps, height, and roughness, so the surface can look consistent under different lighting.",
+      "example": "Mickmumpitz showed Comfy Tatami turning a top-down photo of bricks into PBR maps. He advised checking the height map because a stylized stone texture came out inverted.",
+      "ask": "Turn this top-down brick photo into a seamless PBR material with color, normal, height, and roughness maps.",
+      "originalIndex": -72
     }
   ]
 }
