@@ -687,6 +687,18 @@
     "yt-Z4VF2JsL-GU": {
       "label": "Wes Roth: Anthropic can't track Claude anymore..., Dec 27, 2026 (auto-captions)",
       "href": "https://www.youtube.com/watch?v=Z4VF2JsL-GU"
+    },
+    "yt-gf7CnztYhcw": {
+      "label": "Gavin Ortlund (Truth Unites): Why Isn't God More Obvious?, Dec 29, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=gf7CnztYhcw"
+    },
+    "yt-CAHhtoVdH2A": {
+      "label": "Gavin Ortlund (Truth Unites): Should YouTube Make You Catholic?, Dec 28, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=CAHhtoVdH2A"
+    },
+    "yt-2azNufWiTEA": {
+      "label": "Gavin Ortlund (Truth Unites): 3 Incredible Stories from Church History You’ve Probably Never Heard, Dec 28, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=2azNufWiTEA"
     }
   },
   "terms": [
@@ -7509,6 +7521,76 @@
       "example": "Wes Roth summarized METR's assessment of whether AI agents could create unauthorized agents inside an AI lab. METR had not found an actual case but could not rule one out.",
       "ask": "What is the difference between an authorized subagent and a rogue internal deployment?",
       "originalIndex": -82
+    },
+    {
+      "id": "king-and-maiden-parable",
+      "term": "Kierkegaard's king and maiden parable",
+      "meaning": "Søren Kierkegaard's story of a king who loves a poor maiden. He can't come to her as king, because then he would never know whether she loved him or his crown, so he disguises himself as a commoner to win her freely. Kierkegaard used it to picture God coming to us humbly in Christ.",
+      "example": "Gavin used the parable to argue that the cross is God reaching us in the way most suited to our real need, rather than overwhelming us with miracles.",
+      "ask": "How does Kierkegaard's king and maiden parable answer the question of why God doesn't simply overpower us with proof?",
+      "group": "language",
+      "category": "language-logic",
+      "added": "Dec 31, 2026",
+      "source": "yt-gf7CnztYhcw",
+      "sourceLabel": "Gavin Ortlund (Truth Unites): Why Isn't God More Obvious?, Dec 29, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=gf7CnztYhcw",
+      "originalIndex": -84
+    },
+    {
+      "id": "triumphalism",
+      "term": "Triumphalism",
+      "meaning": "An attitude of assuming or loudly announcing your side's total victory, often before the other side's case has been fairly engaged. In church usage it also means a belief that one's own church or doctrine is superior to all others.",
+      "example": "Gavin saw triumphalism on both sides around a Protestant video on the Council of Constance: hype that it would \"end Catholicism,\" and people dismissing it without watching it.",
+      "ask": "How can I tell confident disagreement from triumphalism in a debate?",
+      "group": "language",
+      "category": "language-logic",
+      "added": "Dec 31, 2026",
+      "source": "yt-CAHhtoVdH2A",
+      "sourceLabel": "Gavin Ortlund (Truth Unites): Should YouTube Make You Catholic?, Dec 28, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=CAHhtoVdH2A",
+      "originalIndex": -85
+    },
+    {
+      "id": "intellectual-virtues",
+      "term": "Intellectual virtues",
+      "meaning": "Character traits that help someone pursue truth well, such as open-mindedness, intellectual humility, carefulness, and fairness to opponents. Gavin tied this to James 3:17's \"open to reason,\" a single Greek word he said can mean \"easy to be entreated, willing to yield.\"",
+      "example": "Gavin said he was concerned about the lack of intellectual virtues in how Christians argue online, and that being \"unreachable, unpersuadable, and dismissive\" is a sign of spiritual immaturity.",
+      "ask": "Which intellectual virtues matter most when I disagree with someone online, and how can I practice them?",
+      "group": "language",
+      "category": "language-logic",
+      "added": "Dec 31, 2026",
+      "source": "yt-CAHhtoVdH2A",
+      "sourceLabel": "Gavin Ortlund (Truth Unites): Should YouTube Make You Catholic?, Dec 28, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=CAHhtoVdH2A",
+      "originalIndex": -86
+    },
+    {
+      "id": "justification",
+      "term": "Justification (doctrine)",
+      "meaning": "The Christian teaching about how a sinner is declared or made right with God. In Protestant theology it is a legal verdict: God declares believers righteous because of Christ, by faith, not because of their own works.",
+      "example": "Gavin described justification as \"the gavel has already fallen\" in the courts of heaven. He said this heavenly legal reality gives a security that lowers the pressure in arguments with other Christians.",
+      "ask": "How do Protestant and Catholic views of justification differ?",
+      "group": "language",
+      "category": "language-logic",
+      "added": "Dec 31, 2026",
+      "source": "yt-CAHhtoVdH2A",
+      "sourceLabel": "Gavin Ortlund (Truth Unites): Should YouTube Make You Catholic?, Dec 28, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=CAHhtoVdH2A",
+      "originalIndex": -87
+    },
+    {
+      "id": "belgic-confession",
+      "term": "Belgic Confession",
+      "meaning": "A Reformed statement of faith written mainly by Guido de Brès and published in 1561 in the Low Countries. It is still a doctrinal standard of many Reformed churches, along with the Heidelberg Catechism and the Canons of Dort.",
+      "example": "Gavin noted that many people know the Belgic Confession but not the man who wrote it. De Brès was later tried by the Spanish Inquisition and hanged in 1567.",
+      "ask": "What does the Belgic Confession teach, and why did writing it put Guido de Brès in danger?",
+      "group": "language",
+      "category": "language-logic",
+      "added": "Dec 31, 2026",
+      "source": "yt-2azNufWiTEA",
+      "sourceLabel": "Gavin Ortlund (Truth Unites): 3 Incredible Stories from Church History You’ve Probably Never Heard, Dec 28, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=2azNufWiTEA",
+      "originalIndex": -88
     }
   ]
 }
