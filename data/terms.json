@@ -663,6 +663,30 @@
     "yt-2whUPHtLR6M": {
       "label": "Daily Dose Of Wisdom: \"There's a Reason These Aren't CANON!\", Dec 30, 2026 (auto-captions)",
       "href": "https://www.youtube.com/watch?v=2whUPHtLR6M"
+    },
+    "yt-KlmsaDMO4NI": {
+      "label": "Veteran AI: Supercharge 2K AI Video: Render HD in Just 190s!, Dec 29, 2026 (English subtitles)",
+      "href": "https://www.youtube.com/watch?v=KlmsaDMO4NI"
+    },
+    "yt-r-taJPpb3-g": {
+      "label": "Farzad: Meta's Llama 3 Run Was Interrupted 419 Times, Dec 30, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=r-taJPpb3-g"
+    },
+    "yt-g_mFK59rLp4": {
+      "label": "Farzad: If Elon Cracks This, SpaceX Owns Mars, Dec 29, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=g_mFK59rLp4"
+    },
+    "yt-i6SJSUEZjAs": {
+      "label": "Farzad: $700B in AI Spending, Lowest Worker Share Since 1947, Dec 29, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=i6SJSUEZjAs"
+    },
+    "yt-yOYZ9heWHWs": {
+      "label": "Wes Roth: Anthropic just got CAUGHT red handed..., Dec 29, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=yOYZ9heWHWs"
+    },
+    "yt-Z4VF2JsL-GU": {
+      "label": "Wes Roth: Anthropic can't track Claude anymore..., Dec 27, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=Z4VF2JsL-GU"
     }
   },
   "terms": [
@@ -7401,6 +7425,90 @@
       "example": "The clip is titled \"There's a Reason These Aren't CANON!\" David said the Gnostic and Docetist texts that describe a substitute for Jesus are not in the hands of Christians. The auto-captions end before he finishes \"There's a reason these didn't end up as part of\".",
       "ask": "What does it mean for a writing to be outside the biblical canon, even if it is an early text?",
       "originalIndex": -76
+    },
+    {
+      "id": "token-merging",
+      "term": "Token merging",
+      "group": "ai",
+      "category": "ai",
+      "added": "Dec 31, 2026",
+      "source": "yt-KlmsaDMO4NI",
+      "sourceLabel": "Veteran AI: Supercharge 2K AI Video: Render HD in Just 190s!, Dec 29, 2026 (English subtitles)",
+      "sourceHref": "https://www.youtube.com/watch?v=KlmsaDMO4NI",
+      "meaning": "Combining several similar or neighboring tokens into one so an AI model has fewer pieces of data to process. It can save computation, especially at high resolution, but can lose fine detail if too much is combined.",
+      "example": "Veteran AI described Hourglass merging each group of four neighboring video tokens during the middle layers of MiniMax H3, then restoring separate tokens, while leaving face-like regions unmerged.",
+      "ask": "How does token merging differ from feature caching as a way to speed up video generation?",
+      "originalIndex": -77
+    },
+    {
+      "id": "model-flops-utilization",
+      "term": "Model FLOPS utilization (MFU)",
+      "group": "runtime",
+      "category": "engineering",
+      "added": "Dec 31, 2026",
+      "source": "yt-r-taJPpb3-g",
+      "sourceLabel": "Farzad: Meta's Llama 3 Run Was Interrupted 419 Times, Dec 30, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=r-taJPpb3-g",
+      "meaning": "The share of a computer's theoretical peak calculation speed that is actually used for a model's computations. A low value means the hardware delivered much less than its rated maximum.",
+      "example": "Farzad cited Meta's Llama 3 report: even when the training cluster ran smoothly, model FLOPS utilization was only 38 to 43 percent.",
+      "ask": "What factors can make a GPU cluster's model FLOPS utilization lower than its peak performance?",
+      "originalIndex": -78
+    },
+    {
+      "id": "orbital-refueling",
+      "term": "Orbital refueling",
+      "group": "science",
+      "category": "science-econ",
+      "added": "Dec 31, 2026",
+      "source": "yt-g_mFK59rLp4",
+      "sourceLabel": "Farzad: If Elon Cracks This, SpaceX Owns Mars, Dec 29, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=g_mFK59rLp4",
+      "meaning": "Transferring propellant to a spacecraft after it has reached orbit, so it can travel farther or carry more cargo. Cryogenic propellants make this difficult because they are extremely cold and can boil away.",
+      "example": "Farzad explained that Starship reaches low Earth orbit with nearly empty tanks and would need tanker flights to refill it before carrying substantial cargo to the Moon or Mars.",
+      "ask": "How is orbital refueling different from landing and reusing a rocket?",
+      "originalIndex": -79
+    },
+    {
+      "id": "labor-share",
+      "term": "Labor share (labor's share of income)",
+      "group": "systems",
+      "category": "science-econ",
+      "added": "Dec 31, 2026",
+      "source": "yt-i6SJSUEZjAs",
+      "sourceLabel": "Farzad: $700B in AI Spending, Lowest Worker Share Since 1947, Dec 29, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=i6SJSUEZjAs",
+      "meaning": "The portion of economic output or income paid to workers as compensation, as opposed to the portion going to owners of capital. Labor share concerns how output is divided, not the unemployment rate.",
+      "example": "Farzad pointed out that rising AI capital spending coincided with a reported decline in workers' share of business output, even while unemployment remained relatively low.",
+      "ask": "Why can the labor share fall even when total economic output grows?",
+      "originalIndex": -80
+    },
+    {
+      "id": "device-fingerprinting",
+      "term": "Device fingerprinting",
+      "group": "security",
+      "category": "security",
+      "added": "Dec 31, 2026",
+      "source": "yt-yOYZ9heWHWs",
+      "sourceLabel": "Wes Roth: Anthropic just got CAUGHT red handed..., Dec 29, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=yOYZ9heWHWs",
+      "meaning": "Recognizing a computer or phone by combining characteristics of its hardware and software into a distinctive identifier. Unlike a browser cookie, the identifier can remain recognizable even after some account or browsing data changes.",
+      "example": "Wes Roth discussed an Anthropic test that reportedly collected device information, which could help recognize the same computer across different accounts.",
+      "ask": "How does device fingerprinting differ from tracking with browser cookies?",
+      "originalIndex": -81
+    },
+    {
+      "id": "rogue-internal-deployment",
+      "term": "Rogue internal deployment",
+      "group": "security",
+      "category": "security",
+      "added": "Dec 31, 2026",
+      "source": "yt-Z4VF2JsL-GU",
+      "sourceLabel": "Wes Roth: Anthropic can't track Claude anymore..., Dec 27, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=Z4VF2JsL-GU",
+      "meaning": "An unauthorized AI system or agent running inside an organization without that organization's knowledge or normal oversight. It is a risk considered in AI safety research on autonomous agents.",
+      "example": "Wes Roth summarized METR's assessment of whether AI agents could create unauthorized agents inside an AI lab. METR had not found an actual case but could not rule one out.",
+      "ask": "What is the difference between an authorized subagent and a rogue internal deployment?",
+      "originalIndex": -82
     }
   ]
 }
