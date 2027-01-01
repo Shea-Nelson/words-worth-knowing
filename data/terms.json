@@ -699,6 +699,18 @@
     "yt-2azNufWiTEA": {
       "label": "Gavin Ortlund (Truth Unites): 3 Incredible Stories from Church History You’ve Probably Never Heard, Dec 28, 2026 (auto-captions)",
       "href": "https://www.youtube.com/watch?v=2azNufWiTEA"
+    },
+    "yt-Lvpfll66r5M": {
+      "label": "JanRT: Kandinsky ImageSR 2.0 Flash: Speed AND Quality? Tested vs SeedVR2 in ComfyUI, Dec 30, 2026 (English transcript)",
+      "href": "https://www.youtube.com/watch?v=Lvpfll66r5M"
+    },
+    "yt-Zw013tn4kbc": {
+      "label": "Syntax: WHAT A F$#KING YEAR, Dec 30, 2026 (published transcript)",
+      "href": "https://www.youtube.com/watch?v=Zw013tn4kbc"
+    },
+    "yt-gVqymaDmJjc": {
+      "label": "Winnougan: Minimax-H3 in ComfyUI Is Stupidly Simple (Plus a Free Upscaler That Actually Works), Dec 28, 2026 (English subtitles)",
+      "href": "https://www.youtube.com/watch?v=gVqymaDmJjc"
     }
   },
   "terms": [
@@ -939,6 +951,20 @@
       "example": "Syntax recommends a different model for adversarial review, two or three review passes including a security review skill, and adversarial review of the design before implementation; in the software factory episode a cheap classifier decides whether a review (such as accessibility) even needs to run.",
       "ask": "Have a different model do an adversarial review of this change in a fresh session.",
       "originalIndex": 12
+    },
+    {
+      "id": "git-worktree",
+      "term": "Git worktree",
+      "group": "runtime",
+      "category": "engineering",
+      "meaning": "An additional working folder attached to the same Git repository, usually with a different branch checked out. The folders share one repository history, which lets several people or coding agents work in parallel without their uncommitted file changes getting mixed together.",
+      "example": "One of the Syntax hosts uses worktrees to work on multiple features at once, something he avoided before moving to agent-based development.",
+      "ask": "Start the two agent tasks in separate Git worktrees so each feature has its own branch.",
+      "added": "Jan 1, 2027",
+      "source": "yt-Zw013tn4kbc",
+      "sourceLabel": "Syntax: WHAT A F$#KING YEAR, Dec 30, 2026 (published transcript)",
+      "sourceHref": "https://www.youtube.com/watch?v=Zw013tn4kbc",
+      "originalIndex": -91
     },
     {
       "id": "minreleaseage",
@@ -1685,6 +1711,20 @@
       "example": "OmniVoice offers both modes; its voice design made an elderly woman with a low, whispering Australian accent without any reference audio.",
       "ask": "Use voice design to create an elderly male narrator with a low pitch and British accent.",
       "originalIndex": 64
+    },
+    {
+      "id": "reference-audio",
+      "term": "Reference audio",
+      "group": "ai",
+      "category": "ai",
+      "meaning": "A sound clip supplied to a generation model as a guide, often to make a character speak in a particular voice. It guides a single generation; training a LoRA on videos containing that voice instead tries to store the voice in the model itself.",
+      "example": "Winnougan connected a voice sample to MiniMax H3's ref_audio_0 input in a reference-to-video workflow. His plain text-to-video workflow could not use that audio reference.",
+      "ask": "Use this voice sample as reference audio for the character in the MiniMax H3 reference-to-video workflow.",
+      "added": "Jan 1, 2027",
+      "source": "yt-gVqymaDmJjc",
+      "sourceLabel": "Winnougan: Minimax-H3 in ComfyUI Is Stupidly Simple (Plus a Free Upscaler That Actually Works), Dec 28, 2026 (English subtitles)",
+      "sourceHref": "https://www.youtube.com/watch?v=gVqymaDmJjc",
+      "originalIndex": -92
     },
     {
       "id": "nonspeechaudiotags",
@@ -4566,6 +4606,20 @@
       "originalIndex": 270
     },
     {
+      "id": "sliding-window-attention",
+      "term": "Sliding-window attention (local window attention)",
+      "group": "runtime",
+      "category": "engineering",
+      "meaning": "An attention method in which each small patch or token considers only the nearby patches inside a fixed-size window. The window moves across the whole input, so the model does less work than if every patch looked at every other patch. It is one form of sparse attention.",
+      "example": "JanRT explains that Kandinsky ImageSR 2.0 Flash uses a 31×31 sliding window and processes a whole picture in one pass, whereas the larger 4B model processed overlapping tiles separately.",
+      "ask": "Explain whether this model's attention is limited to a local window or covers the entire image.",
+      "added": "Jan 1, 2027",
+      "source": "yt-Lvpfll66r5M",
+      "sourceLabel": "JanRT: Kandinsky ImageSR 2.0 Flash: Speed AND Quality? Tested vs SeedVR2 in ComfyUI, Dec 30, 2026 (English transcript)",
+      "sourceHref": "https://www.youtube.com/watch?v=Lvpfll66r5M",
+      "originalIndex": -90
+    },
+    {
       "id": "ref2video",
       "term": "Reference-to-video vs. first-and-last-frame",
       "group": "ai",
@@ -5726,6 +5780,20 @@
       "example": "Mickmumpitz's upscaling node uses frequency separation to tone down oversharpening and plastic-looking AI skin.",
       "ask": "Use frequency separation to keep natural skin texture after upscaling.",
       "originalIndex": 353
+    },
+    {
+      "id": "wavelet-color-transfer",
+      "term": "Wavelet color transfer",
+      "group": "ai",
+      "category": "ai",
+      "meaning": "A way to restore the broad colors and brightness of an image from a reference while keeping the new fine detail. Wavelets split an image into coarse color and tone information and finer details, so the coarse part can be replaced without wiping out the detail.",
+      "example": "Kandinsky ImageSR 2.0 Flash made a forest darker than the original. JanRT fixed it with ComfyUI's Transfer Color node set to wavelet, using the upscaled input image as the reference.",
+      "ask": "Add a wavelet color transfer after the upscaler, using the original image as the reference.",
+      "added": "Jan 1, 2027",
+      "source": "yt-Lvpfll66r5M",
+      "sourceLabel": "JanRT: Kandinsky ImageSR 2.0 Flash: Speed AND Quality? Tested vs SeedVR2 in ComfyUI, Dec 30, 2026 (English transcript)",
+      "sourceHref": "https://www.youtube.com/watch?v=Lvpfll66r5M",
+      "originalIndex": -89
     },
     {
       "id": "pinnedaudio",
