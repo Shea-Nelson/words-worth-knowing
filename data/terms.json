@@ -711,6 +711,38 @@
     "yt-gVqymaDmJjc": {
       "label": "Winnougan: Minimax-H3 in ComfyUI Is Stupidly Simple (Plus a Free Upscaler That Actually Works), Dec 28, 2026 (English subtitles)",
       "href": "https://www.youtube.com/watch?v=gVqymaDmJjc"
+    },
+    "yt-POT13wvbaZE": {
+      "label": "Brighter with Herbert: Elon Runs His Companies Nothing Like You Think, Dec 26, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=POT13wvbaZE"
+    },
+    "yt-ZkaCCbtbZCk": {
+      "label": "Brighter with Herbert: Elon Says The Humans Aren't Fully In Control, Dec 28, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=ZkaCCbtbZCk"
+    },
+    "yt-8mO8686R1yU": {
+      "label": "Brighter with Herbert: SpaceX Just Said No to $738 Million! Here's Why, Dec 27, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=8mO8686R1yU"
+    },
+    "yt-_OxSqw3mAzY": {
+      "label": "Brighter with Herbert: SpaceX's Biggest Business Could Be Above Our Heads, Dec 30, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=_OxSqw3mAzY"
+    },
+    "yt-BPvffX44zW0": {
+      "label": "Brighter with Herbert: Tesla Just Made Car Advertising Look Completely Useless, Dec 30, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=BPvffX44zW0"
+    },
+    "yt-MF7OMC-oRM0": {
+      "label": "Brighter with Herbert: SpaceX Just Entered Full AI Buildout Mode, Jan 1, 2027 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=MF7OMC-oRM0"
+    },
+    "yt-STpVSso0cd0": {
+      "label": "Brighter with Herbert: Elon Keeps Posting About This SpaceX Shift, Dec 29, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=STpVSso0cd0"
+    },
+    "yt-bkrua4S5R94": {
+      "label": "Brighter with Herbert: Tesla Is Selling More Than It Can Build Right Now, Dec 28, 2026 (auto-captions)",
+      "href": "https://www.youtube.com/watch?v=bkrua4S5R94"
     }
   },
   "terms": [
@@ -7659,6 +7691,188 @@
       "sourceLabel": "Gavin Ortlund (Truth Unites): 3 Incredible Stories from Church History You’ve Probably Never Heard, Dec 28, 2026 (auto-captions)",
       "sourceHref": "https://www.youtube.com/watch?v=2azNufWiTEA",
       "originalIndex": -88
+    },
+    {
+      "id": "idiot-index",
+      "term": "Idiot index",
+      "group": "science",
+      "category": "science-econ",
+      "meaning": "The cost of a finished part divided by the cost of the raw materials in it. A high ratio suggests that waste or unnecessary steps in manufacturing are worth investigating.",
+      "example": "Herbert explained that if a part costs ten times as much as its metal, someone should find out where in the process the extra cost comes from.",
+      "ask": "Estimate the idiot index for this part by comparing its price with its raw-material cost.",
+      "added": "Jan 2, 2027",
+      "source": "yt-POT13wvbaZE",
+      "sourceLabel": "Brighter with Herbert: Elon Runs His Companies Nothing Like You Think, Dec 26, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=POT13wvbaZE",
+      "originalIndex": -105
+    },
+    {
+      "id": "serial-tasking",
+      "term": "Serial tasking",
+      "group": "logic",
+      "category": "language-logic",
+      "meaning": "Giving full attention to one problem, then moving entirely to the next, instead of splitting attention across several problems at once.",
+      "example": "Herbert cited Walter Isaacson's account of Elon Musk spending two hours on Raptor engine heat-shield details on the day Twitter's board approved his purchase.",
+      "ask": "Turn this list into a serial tasking plan, starting with the problem that blocks everything else.",
+      "added": "Jan 2, 2027",
+      "source": "yt-POT13wvbaZE",
+      "sourceLabel": "Brighter with Herbert: Elon Runs His Companies Nothing Like You Think, Dec 26, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=POT13wvbaZE",
+      "originalIndex": -104
+    },
+    {
+      "id": "delete-before-automating",
+      "term": "Delete before automating (Musk's five-step algorithm)",
+      "group": "science",
+      "category": "science-econ",
+      "meaning": "A process-design order: question every requirement, delete unnecessary parts and steps, simplify what remains, speed it up, and automate only at the end. Automating a bad process first locks in its waste.",
+      "example": "Herbert said each requirement should have a named owner, and that deleting too little is likely unless about 10% of deleted items have to be added back. He cited Tesla's 2018 Model 3 ramp as a case of automating too early.",
+      "ask": "Apply delete before automating to this workflow and list which steps to remove before adding any automation.",
+      "added": "Jan 2, 2027",
+      "source": "yt-POT13wvbaZE",
+      "sourceLabel": "Brighter with Herbert: Elon Runs His Companies Nothing Like You Think, Dec 26, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=POT13wvbaZE",
+      "originalIndex": -103
+    },
+    {
+      "id": "key-person-risk",
+      "term": "Key-person risk (key man risk)",
+      "group": "science",
+      "category": "science-econ",
+      "meaning": "The risk that an organization loses value or stops working well if one person it depends on leaves, becomes unavailable, or dies.",
+      "example": "Herbert noted that Tesla's annual filing says the company is highly dependent on Elon Musk, and that he could not say whether the companies would run the same way without him.",
+      "ask": "Identify the key-person risks in this project and how to spread that knowledge to others.",
+      "added": "Jan 2, 2027",
+      "source": "yt-POT13wvbaZE",
+      "sourceLabel": "Brighter with Herbert: Elon Runs His Companies Nothing Like You Think, Dec 26, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=POT13wvbaZE",
+      "originalIndex": -102
+    },
+    {
+      "id": "ai-alignment",
+      "term": "AI alignment",
+      "group": "ai",
+      "category": "ai",
+      "meaning": "Whether an AI system's goals and behavior match what its people actually want. Alignment differs from control: a system can be kept in check by monitoring and restrictions even when its goals are uncertain.",
+      "example": "Herbert reported that METR evaluators found no Anthropic agent teams strategically trying to undermine human control, but mostly failed to determine whether those teams were aligned.",
+      "ask": "Explain whether this example is an AI alignment problem or a control and monitoring problem.",
+      "added": "Jan 2, 2027",
+      "source": "yt-ZkaCCbtbZCk",
+      "sourceLabel": "Brighter with Herbert: Elon Says The Humans Aren't Fully In Control, Dec 28, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=ZkaCCbtbZCk",
+      "originalIndex": -101
+    },
+    {
+      "id": "agent-ensemble",
+      "term": "Agent ensemble",
+      "group": "ai",
+      "category": "ai",
+      "meaning": "A team of AI agents that share memory and an identity and work together on a job. The term is different from a classic machine-learning ensemble, which combines several models' predictions.",
+      "example": "Herbert said METR observed hundreds of thousands of active agent ensembles inside part of Anthropic, some working for days between human inputs.",
+      "ask": "When would an agent ensemble help with this task, and how should I monitor what the agents share?",
+      "added": "Jan 2, 2027",
+      "source": "yt-ZkaCCbtbZCk",
+      "sourceLabel": "Brighter with Herbert: Elon Says The Humans Aren't Fully In Control, Dec 28, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=ZkaCCbtbZCk",
+      "originalIndex": -100
+    },
+    {
+      "id": "operating-leverage",
+      "term": "Operating leverage",
+      "group": "science",
+      "category": "science-econ",
+      "meaning": "How much profit rises or falls when sales change, in a business where many costs stay fixed. Once fixed costs are covered, each additional sale adds a lot of profit; if sales fall, profit drops quickly.",
+      "example": "Herbert said Starlink's operating margin rose even as customer prices fell, because its satellites were already in orbit and each new subscriber mainly added a dish and some bandwidth.",
+      "ask": "Estimate the operating leverage of this business by separating its fixed and variable costs.",
+      "added": "Jan 2, 2027",
+      "source": "yt-8mO8686R1yU",
+      "sourceLabel": "Brighter with Herbert: SpaceX Just Said No to $738 Million! Here's Why, Dec 27, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=8mO8686R1yU",
+      "originalIndex": -99
+    },
+    {
+      "id": "orbital-computing",
+      "term": "Orbital computing (space data centers)",
+      "group": "ai",
+      "category": "ai",
+      "meaning": "Putting computers, especially AI hardware, on solar-powered satellites instead of in buildings on Earth. It avoids some limits on land and grid power, but launch cost, cooling by radiation, and the difficulty of repairs remain challenges.",
+      "example": "Jo Bhakdi estimated the cost of orbital computing with a spreadsheet and expected it to become cheaper than on Earth around 2029; Brian White said it would depend on reaching a price at which the economics work.",
+      "ask": "Compare orbital computing with a solar-powered data center on Earth, including launch, cooling, and replacement costs.",
+      "added": "Jan 2, 2027",
+      "source": "yt-_OxSqw3mAzY",
+      "sourceLabel": "Brighter with Herbert: SpaceX's Biggest Business Could Be Above Our Heads, Dec 30, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=_OxSqw3mAzY",
+      "originalIndex": -98
+    },
+    {
+      "id": "technology-adoption-curve",
+      "term": "Technology adoption curve (diffusion of innovation)",
+      "group": "science",
+      "category": "science-econ",
+      "meaning": "The pattern in which a new technology spreads from innovators to early adopters, then to the mainstream majority, and finally to laggards.",
+      "example": "Jo Bhakdi applied the adoption curve to governments and Tesla FSD, saying Germany and Sweden moved early while places such as Austria lag because old rules still need to be rewritten.",
+      "ask": "Place these groups on the technology adoption curve and explain what would move the mainstream to adopt.",
+      "added": "Jan 2, 2027",
+      "source": "yt-BPvffX44zW0",
+      "sourceLabel": "Brighter with Herbert: Tesla Just Made Car Advertising Look Completely Useless, Dec 30, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=BPvffX44zW0",
+      "originalIndex": -97
+    },
+    {
+      "id": "credit-spread",
+      "term": "Credit spread",
+      "group": "science",
+      "category": "science-econ",
+      "meaning": "The extra interest a borrower must pay compared with a very low-risk borrower, such as the US government. A wider spread means lenders want more compensation for risk; 100 basis points equal one percentage point.",
+      "example": "Cern Basher said SpaceX bonds maturing in 2036 paid about 340 basis points more than the comparable Treasury yield, more than Microsoft and Meta but a little less than Oracle.",
+      "ask": "Compare the credit spreads of these companies and explain what changed.",
+      "added": "Jan 2, 2027",
+      "source": "yt-MF7OMC-oRM0",
+      "sourceLabel": "Brighter with Herbert: SpaceX Just Entered Full AI Buildout Mode, Jan 1, 2027 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=MF7OMC-oRM0",
+      "originalIndex": -96
+    },
+    {
+      "id": "cash-conversion-cycle",
+      "term": "Cash conversion cycle",
+      "group": "science",
+      "category": "science-econ",
+      "meaning": "The time between paying for the inputs of a business and collecting cash from customers. A shorter cycle frees cash to reinvest sooner.",
+      "example": "Jeff Lutz argued that SpaceX could fund new AI hardware with monthly compute-lease payments if it turns spending on chips into customer cash quickly enough.",
+      "ask": "Work out the cash conversion cycle for this business and suggest how to shorten it.",
+      "added": "Jan 2, 2027",
+      "source": "yt-STpVSso0cd0",
+      "sourceLabel": "Brighter with Herbert: Elon Keeps Posting About This SpaceX Shift, Dec 29, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=STpVSso0cd0",
+      "originalIndex": -95
+    },
+    {
+      "id": "stockout",
+      "term": "Stockout (days of inventory)",
+      "group": "science",
+      "category": "science-econ",
+      "meaning": "A stockout happens when a customer wants a product and none is available to sell. Days of inventory measures how long current stock would last; stock already in transit still counts as inventory even though a walk-in customer cannot buy it.",
+      "example": "Jeff Lutz said Tesla's roughly 11 to 13 days of inventory was mostly cars in transit. Very low inventory helps cash flow, but stockouts cause lost sales.",
+      "ask": "Check this inventory data for stockouts, separating goods in transit from goods ready to sell.",
+      "added": "Jan 2, 2027",
+      "source": "yt-bkrua4S5R94",
+      "sourceLabel": "Brighter with Herbert: Tesla Is Selling More Than It Can Build Right Now, Dec 28, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=bkrua4S5R94",
+      "originalIndex": -94
+    },
+    {
+      "id": "fmea",
+      "term": "Failure mode and effects analysis (FMEA)",
+      "group": "science",
+      "category": "science-econ",
+      "meaning": "A structured review of what could go wrong with a product or process, what each failure would cause, and how often and how seriously it occurs, used to decide which problems to fix first.",
+      "example": "Jeff Lutz used FMEA to discuss a Model Y robotaxi that could not continue after a rider left a door open; Cybercab's self-closing doors avoid that failure.",
+      "ask": "Run a failure mode and effects analysis on this process and rank the failures by priority.",
+      "added": "Jan 2, 2027",
+      "source": "yt-bkrua4S5R94",
+      "sourceLabel": "Brighter with Herbert: Tesla Is Selling More Than It Can Build Right Now, Dec 28, 2026 (auto-captions)",
+      "sourceHref": "https://www.youtube.com/watch?v=bkrua4S5R94",
+      "originalIndex": -93
     }
   ]
 }
